@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T15:05:23.338Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T20:52:51.059Z",
   "timezone": "America/Chicago",
   "summarizer": "snippets",
   "sections": [
@@ -9,6 +9,35 @@
       "title": "Software deals",
       "items": [
         {
+          "title": "Vesta Software Group Acquires Virtuagym",
+          "summary": "",
+          "source": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS1pCdXVjcXk3T3ZweHM1N2FjVzQ3NE1HQnJ3Z0lVMDJqZ2Q0dDZrbXhDdHFYZFVRU3EtSGo5b3FiSU92ZGNXY05tejJVc0xhQ2s1aUNQU0lLMUQ3TS1mWVNzVVVOMjN2SVlTdkJtczBickVvakRFNTY2aVB0MVdiaVhJdUc?oc=5",
+          "published": "2026-12-04T19:52:09.000Z"
+        },
+        {
+          "title": "Fitch Rates Bending Spoons Notes BB+ Amid Acquisitions",
+          "summary": "",
+          "source": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb09VODBrRnBHLXNEOHVwNC1ucTFpZG5yOUVTYTlyeHJKclIyMjNmUXhZb1VxUjgweGZtaWJoOGVOcDg3UERkaWVScjAzQWJFRWhPVV9pNWphSHBQSWVCNndEM2RHTXFKWkVmUXpJaXpCdDFiWUh0SXRXV2dPVjJKSFZYbXRzZw?oc=5",
+          "published": "2026-12-04T19:27:45.000Z",
+          "watchlist": true
+        },
+        {
+          "title": "Kofile Technologies Acquires Neubus To Expand Government Records Software Business",
+          "summary": "",
+          "source": "Pulse 2.0",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMUhQSE1rTk5ZX2pPSm9ncHhnTWxjX2lXZEhNc0k3cURWS3VEMllyMTFzMEtiS3Bab2pKX3BaRGs1MWZ6dno3eEdlM3BDdjBrMHJnM2Q1WmZiTUlZdEpVSG9uUGNFWmFqalJfTlBxQUFKTzBlNjR3eG5HZGozbnNveWFWallSSUFTVWxnd2ZXNjV1VVhMQ0ZZbkhJeUtqdk0xYi1KbA?oc=5",
+          "published": "2026-12-04T18:47:53.000Z"
+        },
+        {
+          "title": "Yokogawa Acquires Production Scheduling Software Provider FLEXSCHE",
+          "summary": "",
+          "source": "ARC Advisory",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSkt1YndSajVNaGFLaU44Z2hxUGl6dGhfUEgxNXRCN2pNalBhVEJadXdjNllUbkVabzNZdVJxRUJZTGtZMFozWkRQeGpqTkt1RG5qUU9maXdhamdXeGg2QzV2d1daYjZfc1Bqb0htbG5MMjd5Sk1HcFdrcnlyY2ZaU0JkSnQ2Z3NIdE5aX3pLY19zM25reGxZTXpR?oc=5",
+          "published": "2026-12-04T12:00:00.000Z"
+        },
+        {
           "title": "The Platform Group acquires ApoZin Group, Pharmazin GmbH and the pharmacy platform Amamed; AEP acquisition discontinued",
           "summary": "",
           "source": "TradingView",
@@ -16,46 +45,18 @@
           "published": "2026-12-03T11:00:03.000Z"
         },
         {
-          "title": "OMNI Acquires Innovative Defense Technologies to Accelerate Software-Defined Mission Systems for U.S. Defense and Intelligence Markets",
+          "title": "Access Group acquires fulfilment software business Despatch Company",
           "summary": "",
-          "source": "Business Wire",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOT1QxVFhkblNxaHdFa0tRa2lwTlBxdG4xc2E1cGJaak8tOGpMSXVyR0YzOGVXU0UzaE8yUzlhSzlMNDN1b2Y3TFUzVFZUVXQzbmpsUEFxdTRycTZVRWVqNTNNUmxqR0dSTk92TXpXT2FZVnNaMVg2by05eWRLMEJZTzNxTXNfLVpTbndXXzFLUU9OZURsREtmZFhiSkFuUVZGd0dlb3pSem1tc3VoSW03Z1pMWlluYS1WZHNsc01aTFVqXzFxZ1RqSFNPdXVXTFQ3anhZd2hoZllhRXhkTm1LQ19fa2gzY09tTm1wb0hjb2o2VzhkVkpEenN0aVl1Wk5UVWxYNGh6TlJ3d0JqS2RVc2lKS3dKeHVlOXpR?oc=5",
-          "published": "2026-12-03T13:00:00.000Z"
+          "source": "Business Sale Report",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLV9aWnJzTTktWUwyOFFmSjBkUHJxQ3pmTTZsTVZDaFhUNVdDdDZPakpsdXlFbG5IaGNiRTMtekFZbmtsb3BLRHNNOUdnV1FUNTByX0ZkUDlOODNJTXBVZmhKWkJKaXVCQzV3LXgtNFhLMzA0UV9MVUZDM2plVEhqWm82alhMOU80d21GY1RXVE1GR050Nmo0VXJqa2F6WjFZZEllcmRVbzAxcEVzb3ppV3BMbFAyN0lSQ0NQdFZxUjfSAcABQVVfeXFMUFhyZkJ3LWdwaXJOYzFoeENaVUJ1VVlocTRIYWtVallxLWQ4Q2FhQWh4N2R6YkNKaTc1RkZxVHR2NnBNMjJ2RHptOFlMUW9yNHUxc1JZTUhwdXFoS29UbVdTakZOaExmU0RDa2F4aFotR01HWXl4T1hHVEpYaXR6OGNLakpIdnRrNHg4NWdRaGhpd19pREhoODdCMFVPbkl5Um5DVlZCYTVMLVdtZUpVdmF2SThUVjRnbG9FRjMwa01W?oc=5",
+          "published": "2026-12-03T17:24:04.000Z"
         },
         {
-          "title": "Circeus acquires Testersuite to bring AI to software testing and governance",
+          "title": "Munters acquires chiller optimization software provider Exergenics",
           "summary": "",
-          "source": "Tech.eu",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmF1d2FlbjJlQ0g2V1V5LTVsYmxyajFWTTg0Ym1xVTlHOUhIbnFVam9uemg0Tm5yTGVhQ1NJRTlYMm1pamp3UllrajB6ekVQVVk1RlhsNGgxbkZJWjNSb01KS2JrSmYwVEN4LWVTZTQ5QUJQd2k3VEltdU5vbEVacm02dHlDN294V25wMldYV0g4OVVrOEFOd0ZVUXZIUkJMaTJsR1RR?oc=5",
-          "published": "2026-12-03T11:22:11.000Z"
-        },
-        {
-          "title": "The Access Group acquires fulfilment software firm - “strengthens our ability to support customers”",
-          "summary": "",
-          "source": "Insider Media Ltd",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ0hYXzNmMndabjYzNFVLTElfWkhnaE1jMk1tQWhiYWZhRXZ6RmMwYW5pWlJHdURJSXZ3eU5CR0VGdE5HaVNtbjRocndzRElOYWp6c2VWWER4N3NKZ185X1FkQ2pDZktVaWJTTFNWanhZNzhkQXpMcDZuenkwSGdHS0xtYldkZWViTTctZ3E5R1E3ZDd6TUtuQXpIR1BWazhScWpNSXZHenlabjlpWk5uYzU2YjJzX1BHZ3BMZ1Zla25PTkhudVQ1NmxhcjBJa25kTmRCZg?oc=5",
-          "published": "2026-12-03T08:07:48.000Z"
-        },
-        {
-          "title": "Infobric acquires Ditio to expand construction software business in Norway",
-          "summary": "",
-          "source": "Beinsure",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EajJoQjcyRjFETHZqQk9uM3FpVWx6dTlsZVZtcmVDWFh0bzU1TVM2QmJ6TWNTYkFpbDZ4WDg1eUpDX2l3U2J0cGZBaDJFZUNnNGFTLWVCYjdrcE1KSVlZ?oc=5",
-          "published": "2026-12-02T20:12:32.000Z"
-        },
-        {
-          "title": "Vesta Software Group Acquires Virtuagym, Eyes AI Expansion",
-          "summary": "",
-          "source": "Athletech News",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMTA3Vk1yWG1BSmRLS0kxQmoyM29zdEQ5VGFNbGRkaEJSLUtNdXhncGNLaUVuTllWQ0ZoT1dIV2RvNVd1TEUzUnEzS1Q2ZFM0a3hyQ3dOQ3pKV3R4MFZNTEhRTkdzMG11M0p2cXNHNm9xTFVpZVY2Y002RHBrNHZJQlc4bVBkSXNWNk96Ug?oc=5",
-          "published": "2026-12-02T14:55:32.000Z"
-        },
-        {
-          "title": "East Yorkshire fulfilment software firm acquired by international group in undisclosed deal",
-          "summary": "",
-          "source": "Business Live",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVJGMU1jMVowWjNwYW4tWEJrMWFNTlY5VmFYSkwyWm9HM05YMmtva19hdXk0dWdYa3RHQ3luMEprUEsxaFVwa29oUnprcEpPWGloMDd5M1pZemJBT0xUb3hHTXlEc18ya29ld1VlS181c1BRUmNXb1lUWlhZdVhPdGFVb1owWFVpUnUySWVMeTl0bHA2SVHSAZsBQVVfeXFMT0VlaEtRb1VzeFhSQ1QzNXlEV1c3MndyQ3J0VVdfOXdIeUlLdHFhUFNCNmZJNlpPN0NGdWtIOU5VaDQtQ0VPZmRERXE0Z0poc0dLM3doaUMtWmZ4dk01Y1Q4NzdNLXE1OUY5MlNMNUk2U2ZJNi1uZXpJZWVqdE8xQV9aeXpGWkRLZF9TajhRdnNHRm9fbjJWNUVURUk?oc=5",
-          "published": "2026-12-02T14:55:00.000Z"
+          "source": "Data Center Dynamics",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkNoRjFvR3RLdWFlNEdhMUU2R2ZKb2V0TWdkNWlBQld5a1BzYXMzUG5wWVY3M3FiVnplTkpOR0dEQ2NjZk5OSTgxaVhXSDQ1cEd2alJXZWVjMkJkVHYyNWFnNWJHV3NvY1RDdk1xQllZU1BtN19VTTJja2FOLUxnQTFNMW9GN3FTRkdxQXhFYnU0MTdTZnJfVEstLWdPeTVGUDJfZ2pPRTZaVU1USnNN?oc=5",
+          "published": "2026-12-03T16:25:00.000Z"
         }
       ]
     },
@@ -71,18 +72,32 @@
           "published": "2026-12-03T11:35:12.000Z"
         },
         {
-          "title": "Obvi files for Chapter 11 bankruptcy protection in Delaware",
+          "title": "PUBG Creator Brendan Greene’s PlayerUnknown Productions Files for Bankruptcy, Winding Down the Planet-Sized Metaverse Dream Built on Its Proprietary Melba Engine",
           "summary": "",
-          "source": "Stack3d",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZYktPTkNySFEwRjRTeHlTWEUzckVZdEcwdHR2MXZKZFpOOGhWczV6SExNSmhlNWNDaW9XOVNJOXFkeHh3WEMxYmtkTjdieFU0NkFyTkphXzM1dHFQTVNpTjJtaEhPSTBuaVVr?oc=5",
-          "published": "2026-12-02T22:34:00.000Z"
+          "source": "Wccftech",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV0JfS0pMWi1wSDhEcTBDbmJJZUJxS08tdmVuVVlqQ0tXMGllR2dYbHh3dVRadXVENGd4ZUNXamtncC04aHJMZEJ0RUc4RWE5R3NGeW9aaVBzalJfTTNyRjhRV2JlNXdnVXJ5ZHRuQ1FvYU1CZEtZR253Y1QxeFZCUHgxbVhWX1FMd3JBSFJrY9IBlAFBVV95cUxNLVVTaFJBZGtuanZQTXNqc2FkSWxYa0VXY0dvMU5OcUp4UHZzNk5hMGJFMVVPTnBIWGJmZ3doM0lJMTRWVllVRXhQNXNidjdMMDFYUTB1d21OWGpyZXo0bEpVMDEtb0Rqa25uNXlmemZ6VDYtMmZkcWY2MXpSOW1TNGxYMVV0NzRnSmJQRjgwcUZlOURr?oc=5",
+          "published": "2026-12-04T14:15:00.000Z"
         },
         {
-          "title": "Fresno’s Barney Butter files for Chapter 7 bankruptcy with more than $6M in debt",
+          "title": "Craft Brewery Files for Chapter 11 Bankruptcy",
           "summary": "",
-          "source": "The Business Journal",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zdFhHNnhVVm8zY2F2c3ZvNDZFb3RaOElXemZYZUhVZEI4SDAzLVZ3RnpYRC0ybERxcGstT000aWhDUnFLNEZFLThYdGYwNV9WQ3VBUmRaLXBZdzVSYVNCVzgtSE9xWktlZTREUTZnWTk3UTlxQ1JDbkYxS2x1Zw?oc=5",
-          "published": "2026-12-02T22:25:03.000Z"
+          "source": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN2VaY3NEc2QwZmdJTVdPemtUWWlOLVFsZWlDR0dXYW5RX3pBVU9EamsyVFA5SnptMGJmNk9ZNy1pWEp1MTBTek5IaFd2RU9zZGhUeEpzcE5sM081RmNIc2Vnc0JiZGtYbnd1VUFHdDVMVE5hQWhuQTBwRXlma29UWS1jYnpDQjMtZVJBNzlBTkZQTWdSTEVrZFdzZUwyWFJnY3c?oc=5",
+          "published": "2026-12-03T17:25:07.000Z"
+        },
+        {
+          "title": "A 24-Year Business Journey Takes an Unexpected Turn as This Florida Contractor Files for Chapter 11 Bankruptcy",
+          "summary": "",
+          "source": "WhatNow",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObWlGaEF2LXZpQy16R1ZYRkY5TlJKelZ4YnBWYTRuSG45R0hJT3BORmJlYzBwbC1heTc4RkxCOEhmbERqU1VNaVEzaU5sWlV6MkRTc2hiREp1eC1jX1lhcHBfVlBKM0tJdnhfdXdGelY5VEt2cEp5VG43X25zSFk2NGhELTI0X2lHQ25NMmJIT1BUWHZ1c01COWpHYkRrUDdLYkd3RGxkOW1xbVY3UHRObUR3WWRVNnlSYVdEWTNsQkxBc1FmQ0hQVEdVYlhFTVF6YmVGeDN0MnFVTzVMVkN6Mw?oc=5",
+          "published": "2026-12-03T10:41:32.000Z"
+        },
+        {
+          "title": "‘Everything Must Go': The Children's Place closing all stores after bankruptcy filing",
+          "summary": "",
+          "source": "NBC New York",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmtkekN4cEttaDQxeXdlTUdfeEdaNzFrMTQ3TnlJbWhrdGVXanNtRmhsd3dud2pubG5EZ0NJRE1HY3NIcDZsUVZSUnh2VjhMVWc4dmI3Si1PWTJLdVQyQ3JQbl9LenpDM1hRWTJHSVFTMU1laU1LcTdQbGdDc0pJNFVPc0ltQzEwLXVCMUQ0b0hLZm1xVXd6X3kyX29XT0FsNFY2WmszWFBRWGhBZnVvYldR0gG6AUFVX3lxTE84N2c4V2xUZlk3Y2FRQlJLWmVIQVJYNDh2VDFhNlpmSkhuc2pkUDZsSUl0OV92SGFRckFsc01MSFJ0QXNiVFgwSEZPQ1FtQUh1MkRXV1Z0WS1LWVBIUW4ydmYwZHphOXNFQ2JFSU02RkpaNnE3R2QwT2dJUXFTNkJReVQ3NFFReXQzbXlURVd4cnFhb1FFX28wdmJDbTJMaG56eEdaNEQyajFaZXFoNVZra2VxNm85dGhDUQ?oc=5",
+          "published": "2026-12-04T17:30:48.000Z"
         },
         {
           "title": "Under the Hood: Wine Country’s Distressed Owners Head to Bankruptcy Court",
@@ -97,20 +112,6 @@
           "source": "MLQ.ai",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPejFvZzRiTkx5RFI2RG5xM3Y0RlpsT0hUNXRpUEl4ZGtIdEwyZGpLdHBRX0FwMjgtZFJQUkdNOGhLQlE4YUZqSWVLMDRxeDFOSl91RGlBdncwa3Vlbnp6WGFIVHR6akZPZUlOS1F5amhuY0IwV0JSZVN4SEtQN0owdkVGRGpwTjZuLWFUUkhhekRnV2RE?oc=5",
           "published": "2026-12-03T14:26:16.000Z"
-        },
-        {
-          "title": "29-year-old famous restaurant files Chapter 7 bankruptcy",
-          "summary": "",
-          "source": "TheStreet",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUnBiMnVPeWEwNElZOTMwU3F3WTNTX0pobGhWeGhaU05LWl9hOGw0TkdpUXc3U0dnVmZVZEVyYVBkQ2djNkE1NGFNMUtTeFRjdFRVRDkwSUhzR205S1k2aXNkUS13RXF3aGlSRjh2TnBVMWlsa0p4Tk8zMDFENmM1QTBMNm9HNU1aODJiT0Rjb2NKVmJmRVNN?oc=5",
-          "published": "2026-12-02T18:55:05.000Z"
-        },
-        {
-          "title": "After $175M San Antonio jury win, tech company winds up in Chapter 11 bankruptcy",
-          "summary": "",
-          "source": "San Antonio Express-News",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeFBLdWNacmMyU0VCX3ZtUW13aE5zQ1laZ1prbVZhMWFodFZUcDI4LXhXQjMtQzJRRHUyQjhiLU43Z2hZOHJweVg2UDVSNldKNjU4aHBpMjdCWjdRNVVIV0hBRVpISHlTRkFrX0NPTHZzdUNQM2ZGVWhZR0VBWTl3NXg2NXpsVzg1NmhTQ2ZsbFBEVFJLekpWZk5XUzFrZ01pQmc?oc=5",
-          "published": "2026-12-02T18:58:19.000Z"
         }
       ]
     },
@@ -119,11 +120,18 @@
       "title": "Regenerative ag & grazing",
       "items": [
         {
+          "title": "MSU researcher leading $1.5M project to advance regenerative grazing on abandoned croplands",
+          "summary": "",
+          "source": "Michigan Farm News",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWDd4cEtqbXlQX1hjdEp0YTFTLTlVa2dsWkRKWm9KWWt1Z2VJajdwWU1WNE82Umo0clFDWWJFY3hiOXFOT3BIU1V6QjlOMGpVSHMxdFZET0pZX3FmUzJJSGlwWEE3ZFdaczQxWXF5eElwRzVMYWxscFpQMk96Q2pRb3FWWGVUSjgxNDNVci1UbldBU0VtWG4xTHZoSG5aU29fYkV4NVFqd2dmeGtrTFo5SFZUWmRkT3RzVXFzSjZvRWw?oc=5",
+          "published": "2026-12-04T18:03:48.000Z"
+        },
+        {
           "title": "Young farmers graze cattle to manage soil health, steward land",
           "summary": "",
           "source": "Farm Progress",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnNHU0tYSGV4NTlVSnJQUnFoeVJwSFgwZU95TEZ5VG5DSG1abWcwMjVvTG55bTR0RmNIbFZRSWNmS1ZRVjBSM1c1cTlseVBTQUl2d19DWnhvM3M5YkcxcWJHYlRvbnlYYmV2ZW53aUtjYnhURVRkTy00ZnM2UWZGTDNOeVJ5V2Q5NFhpa2VDc3p1SzdLNHZTaGdIYmZYaGdBVEpGdA?oc=5",
-          "published": "2026-12-02T08:06:27.000Z"
+          "published": "2026-12-04T08:21:21.000Z"
         },
         {
           "title": "Revitalizing Pasture with Targeted Grazing Using Virtual Fencing",
@@ -133,39 +141,32 @@
           "published": "2026-12-02T10:04:26.000Z"
         },
         {
-          "title": "Mars expands regenerative agriculture partnerships to continue supporting...",
+          "title": "Guest article: Why innovation in soil health won't scale until farmers can see fast, reliable financial returns",
           "summary": "",
-          "source": "Mars, Incorporated",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSmMyMHpHLUpxc2JLTkJnSnFYNkFWeUdYYkJfTkJrcTA4R1FaWWdGUmcyTkJxbnY3VW9XNUJ0WWNVeGpEOXhIZmEtTGMtZ0hOZ0FOM3NMWWc2NnlxbEpZRWt1eUtUT1B4WW1yd0luWk5tMGV3VExjYVNpRGhscVJVVHBxWnUtZ2I3b3BTdlVBVTFRSnkxckRRTmVlZ2V3SDJtRjVhNS1uNmIydmM3TWxFZjV5Ty1WQWJpQXh3U1c5UVpjeUtWUmtj?oc=5",
-          "published": "2026-12-03T14:46:08.000Z"
+          "source": "AgFunderNews",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPamo0TEVnaVgyUmZSdzJoLUpxd3BCZ0thVWZ2UmY5ZXE4Q21kZnpIMlFuaGU0bmc3bzhkVzBkMWJqcVlOdkNKNjVEMHRiS1ZtZl9icnNsWFFiOTFMUXpHQW9XY0ZSXzBaLXI1OE9hN0FWZ0d1ZXhGSVpjTjkwZEJGbG9VdmU2UlNuMlE2OXNrVlhUYklDOURHUkxheEs0NWFHZGFzc3VraVhzNFdrc3ZlWmlKdmk2dXdVTGRCV0hVWGhqZmNvM05UV3pfQTJhQQ?oc=5",
+          "published": "2026-12-04T11:00:21.000Z"
         },
         {
-          "title": "Screening of ‘Groundswell’ doc in Coralville spotlights regenerative agriculture",
+          "title": "Back fencing to protect grazed pasture",
           "summary": "",
-          "source": "Radio Iowa",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTBITW1mY0p2Z2VSWG53WHA3MjY1bUNTdzlVTkNYS2E3WnVmOE4wWnBZRGpBeUVHaVRjRkQtQkwyVUNncGJUbTZSN2UzS0ZYNlpBQmc2MERjMGxtX3JBdEpJZ3FqOGdpUGV6eTV0Wkt3WmFkZGx4TzY5YjZQekFhbFpGejRERUJaUE0zOTVXaUJ2SXJ2dUpvMkhPLTR4c3dXX0FxR3F1RlEtQVl6clcwYzUyNC1YUkk?oc=5",
-          "published": "2026-12-03T12:03:43.000Z"
+          "source": "AHDB",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVXRVVE5pa2hrTmFEV25KZzRiYkp1eDRRQWNvZ2ctSGFrSEhLV2Q4LWF2WDc0QTI5TlV2eE1YZTZGajNsRG1HdTdTVGhveEphOUJNbUZ3ZDhtZlRDSXJuVGJkVk9OYzFnRzM3a29uOXFxakRFVnFtZl9JWkxZaWdmVkJn?oc=5",
+          "published": "2026-12-03T14:52:29.000Z"
         },
         {
-          "title": "Redirecting farm subsidies to regenerative R&D could raise welfare: IFPRI",
+          "title": "Could regenerative chicken production be scaled up?",
           "summary": "",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQndDN1dkeVRaV0JROTZJdHFPcE5wRktsV0xpZElLZ25KcEh2UHdHZ0QyZnJNRXdyYW04anFwbk9pZzlRcmRCakNSVTZOTUhMXzB2Q2ttM0c1c1NwbjNZQ3BQcnZVSWpxaHhKZkxLMU56cjc0N0pHVmxOU1FmZGF1RExUeF9Jczc1aDFYOFdKWXNFbmFFbUdnWnJiSU04bXFLZzB4ajNUSFFicTNyVUxCbXVGUWM5cTAzekEyUDJ6d2RBTXExNmNpdTlqcWZLcjZR0gHWAUFVX3lxTE1ENGxVcWIxTWJJYTQ0Z1V5dWFKWjFPUU5UaHp3NjdQREdHZ1JWaDl1QUlfdmpUblFfdU1IcDZXb0dVZEdMdm1QUmp1Zk9JUDBUY0NRZl9seFdmRFZTZEFYNm5Eb2EwUVdYcnFsSnFzZFpMd054TURKeVBPVjFMendYMDIxWmlfc1NsN0Fob25ndEFSWnVBVnUzVTEzeWtRTkhXeUFBSVowTGZBOWZOUDItS0hZcnlUbE5KZGlDYVd2YlJTeXZzOTRvSjE3Nm1uWWw2cFpfd2c?oc=5",
-          "published": "2026-12-03T09:28:08.000Z"
+          "source": "WATTPoultry.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3c3S3hQM2VzU2x6Ri1HWjhVRkdzWlU5UndKVHllRUFCRGJNMkQ3OURxRl9BdHpMUl9RRnBRWW5mQVAxaWxNVE9iNkl3bi1oTkhpTWNuNGZBTTN6MTBZVlQ0ZU81WWlhdExsczBrTmlLYVBuWk90OFdkcmRGRkZmVzhpR09ZUHdFR0E0YzhWNkRDbUIzSEFMMWF2MHRGbmpvT0d6WjhINDVQY3lrNk1GNUJTZjlPaWwycC1r?oc=5",
+          "published": "2026-12-04T16:16:45.000Z"
         },
         {
-          "title": "Six tips on grazing management ahead of spring turnout",
+          "title": "Regenerative agriculture in Portugal: new opportunities for farmers and businesses",
           "summary": "",
-          "source": "Farmers Weekly",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX3p5Z0F1RXJ2T1ZQcEw1d1hIV3l1SzBoMHphU0p6VXlNb1FOZWJiVFJubGM3RDBPQUgtb3lLbzkwVlhNU2dDTHpMTlVLa19Tb05NRzUtOEdwYmlpWWQyM09ucUhmQUpQVEZhOGZmS3hJOWFhZm1CX05rM0tKZDM2VkMybW0wbDA2TTYtdGZoelhlMWFRXzRMOVZqS01vXzZvdXlwTmc5YUVlVnc?oc=5",
-          "published": "2026-12-03T01:01:34.000Z"
-        },
-        {
-          "title": "Long-term grazing trial uncovers surprising insights for weaner weight gain",
-          "summary": "",
-          "source": "Farm Online",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm50bUNpNzBzQldueWppRzRSVzV3UWx3bEtEZVktTE5CX0RFckE3ZmdCam5wenhtczgxMV9wbDdBUEJWcmI4eWIwRE5GQzhOMDFTQ2VQeGIxczl0eEZGWVBPbVk0TE5EZVJPRmZzZmV1dUQ2Nm9yamhWb3VUdE81c25DUXA0TnJBWlZIZ3M4czZabTd6T21Ea1U5bVZ1WFA4VmxIbHFyTWt2dTA?oc=5",
-          "published": "2026-12-03T01:09:36.000Z"
+          "source": "Agroberichten Buitenland",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVHJNVDlta0JPR1NUNDN5bTNwTjJFYWY1QmlpQlk0V19wUkZHbENyV1VxLUQtRTJmTFZnZjFCWnViVDhUb2VxME1pdnhheHJxWHhHU0hpMDVCa09VZi1DYU1vbkdEWUJldlJXNWJfa2wyU1ZNRU9oaTRsLXRDR2FOYmE2SXVZYUNrVklDaGdMNHVLd05hdFZ5aXNRbkpzZkd6YUYwQmVBNG1ydHBNaEhQcVVoT1BzY2VyR25scC1BOHF2dmJrX0NDZHZkekRkX2hubzNfRDFHV0FjWVM4N1Yw?oc=5",
+          "published": "2026-12-04T12:09:11.000Z"
         }
       ]
     },
@@ -174,53 +175,53 @@
       "title": "Cattle & ag markets",
       "items": [
         {
-          "title": "Live Cattle futures fall as Feeder Cattle lock limit down.",
+          "title": "Weaker beef demand and burdensome supplies pressure live cattle",
           "summary": "",
-          "source": "CME Group",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbEY4bVRtaWw1MGxYN2RSRnF0dEVmc3N0MDEwejh3T0lFTy1iQ0xEcG5FZ1BiS2V6X2hBOVlwNDJ6aVZ1WTVBSmozd0VUQklSbHhDNzVnRGpDb3p2VkVpVEZQbm45cFlzdzdiRldtNzdiUEJGSWZ2azBwQ01wTkI0djNrMHktWXdnVUg3LXdFVmFja3FsYno4cnFDQmJIS05JczhzWVNBWUh0RnVSdnZnMmxJdjFGcFM4NDViQ2V6WVgtOTkwSEp3NEpqWQ?oc=5",
-          "published": "2026-12-03T00:00:40.000Z"
+          "source": "Grainews",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTGZaNGlkejc0dUdGQ05VN3ZrWGFBaWNPUkFwUVdGRW9sd01UQ0Rla0JUMlZsOHNjZHExdEs4dzIwQVdHLUlTdHJESG5kMm1kNmZJM0JWa08xcXpSeVh1R3owaTF2SjdDblhOWWxGTnJmRkVBZF9UbHBWQ2QzUnV1bDBBbktDMlFzTnRqNVNzY3BiTFBFQjVCS3J3?oc=5",
+          "published": "2026-12-04T16:33:55.000Z"
         },
         {
-          "title": "LIVESTOCK-CME feeder cattle futures sink by daily trading limit",
+          "title": "Feeder cattle futures fall by daily limit on selling - CME",
           "summary": "",
-          "source": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQejNiZWpQd2lVUEZQZlBGRjdZSmZzSFhBNERJR1dBZ0JaRENxTHpHNjdMcGwxMjdVMDlzdzZEN3pCOWFXNTZJdnNXQk1UR0p2ZW1ibUxzQkpieWliSlpJdVFYcWFtZER1LTdDQ1h2Z1A1b29GTGh5MWxKVG1BN0ZSekR2UWZXY3lUYWVtRUw4cXlkckt0Y09VN202Wmh5NTc0QjlDQmlqRlFmNVdhRkg1NTk1WUVrWm8?oc=5",
-          "published": "2026-12-02T23:18:32.000Z"
+          "source": "The Cattle Site",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQemFsa081TG5ybHlqbk9yWmFuenBoSEczVUp5dVgwb1pBZTVfLUx5a1ZRdWxkSVJwQW1FVFRHcjhZMkFhdnVoenF6NmVQVVlvbDZjb1BmVlEwWTJOQ0RWeTZ4dWlVYXhDN0VlcEdLQVFPWFNwTXlKTy1YODZJcF83NFE4LTdBNXozS1V0VFVQb3ZHYmVWNEE?oc=5",
+          "published": "2026-12-04T02:21:22.000Z"
         },
         {
-          "title": "Grains Close Higher While Feeder Cattle Fall Limit Down | Wednesday, Dec. 2, 2026",
+          "title": "LIVESTOCK-CME feeder cattle futures rebound",
           "summary": "",
-          "source": "Successful Farming",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVTRONVVUUTFjeloxTEFVUzBYNkFna29SNUhwOUppVERoREFrdnlXakxPSHlNS2t5cGdsWTA1QWVSWTFnRFBmSXJzb0lTLXk1YlJnaHZnNlJNRTAta3VoUzdRcWZQdjFFRVZBWlhQWXE5TU81ZU1kb2ZaRlNYMlMwb3poSk8wTVVITTFvSmphSjQ4Q01mQmd3V2tQMERDOUZWcW1mSXA1MnBaVFVqNG5ZTnpjWVpYcE0?oc=5",
-          "published": "2026-12-02T20:02:36.000Z"
+          "source": "Dailyhunt",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTTRxMkhhUEFqcktLNnk1R1JBaFNXc0F3SHU0UlhKWVdfT2FlWGtIcXM1R1RPWG5YaWNReHJDczhzRHczcDZEUTV4dl9leDBXUHJBZ1FscmdDWmRMX3p0MTFScW1ZVmdnMW82ZHVYUmRiY184VEVpaDdTUUljUmJucDh6eGxleUlOdlRUQVQtYXAwb2RUdUNhMFpwcEIyRGZ0UFV2QVJFZWtuUEhBbEs5bjNqT3lQMXlVTjdJUWNZYVkwejJBVXdENzhoMEItYTF6eUE?oc=5",
+          "published": "2026-12-03T23:59:42.000Z"
         },
         {
-          "title": "The Fed Cash Cattle Market May Have Another Chance at Trading Higher Before Christmas",
+          "title": "Ground beef topped $7 a pound this year. Economists warn America’s shrinking cattle herd will keep prices high",
+          "summary": "",
+          "source": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSmxEWnVVVE4zMXlSVzlYTnI0QXl0X3JYQm80UTJNajVobmY0cmNwaFUwNm5xQ2dQaG9sYUJnQjJRVjd1VVkyNGRpazQ0VVN0THMxalhBQnhsQU1XSThDdDBZSkVZY0w4SXJ4SEJUb1AwbEUyaGRRcUw3QVNKUEJycGN3?oc=5",
+          "published": "2026-12-04T08:50:00.000Z"
+        },
+        {
+          "title": "Cattle Futures Rebound Thursday After Wednesday's Limit-Down Move",
           "summary": "",
           "source": "DTN Progressive Farmer",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOUdLYmUzOXo3aUFUNHdkRF9aY041RG9QcmhQX1dNT0h4cnJaRmF6cUFMQm1zekgxMmw3MWZlU3lHZWpEb2xBZDVWWk02RE1HR0lOdDQ3eXVVb0FLTW9vZy0zcGxmQW5IdURPRDBCcS1wLTdjc2lCZkpYSTBmLTdxX3UtTlBfUUJ0Z21ZbHVTTTRTeGsyMzdLQ2d6clF0OVBr?oc=5",
-          "published": "2026-12-02T14:23:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS29QeWVobF9yWEFpMmF2N0llbUN5dTZ0dUJrVW1qSXZBREkzNURHTlFPX0N6NUxuLVlQQkJ1YkkydGhMSGMyVHJaYm1oYnRDd2lvNkJLWjZYV2M1bnh3YXZYc1ZTeDdmUlBKMWVBVGFyNmpDd2RDUXBNa1l0SzR0eWRKNTI4SHJWZnEyWVBBWnRvelRlRlZiM3c3dm04ZmQ2M3cw?oc=5",
+          "published": "2026-12-04T12:00:00.000Z"
         },
         {
-          "title": "Tight cattle supplies reshape beef industry outlook",
-          "summary": "Economist reports that limited heifer retention, strong consumer demand and delayed herd rebuilding could extend the cattle cycle and support even higher beef prices next year and beyond.",
-          "source": "beefmagazine",
-          "url": "https://www.beefmagazine.com/farm-business-management/tight-cattle-supplies-reshape-beef-industry-outlook",
-          "published": "2026-12-02T15:14:16.000Z"
-        },
-        {
-          "title": "CME cattle, hog futures rise on start-of-month fund buying",
+          "title": "Beef Demand Holds as Pork Struggles and Cattle Swing",
           "summary": "",
-          "source": "The Pig Site",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV21vZWRPblJ6NnVFb1EzZm1adzBBNXlSSkZuY3hSdHE1MXZWV2JkcENyd1NsX25IM1NTN2M2RlZDcjJWTUg4dmRrOUxMRXYyMGhROS0yV3VhZmlKZE1OZ213RHhCLVdiOGRVREtpVzhEVGp1emhiajVnYzdSbHUwQ0d3dHhqc3hPQVhLM3B3d0lxQ2V1cE9zYk0yVDdpZw?oc=5",
-          "published": "2026-12-02T20:29:07.000Z"
+          "source": "American Ag Network",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS2lYQ3FXSVE1TUVIRzN2ODBISFFRX1QxR3dGS090ZjVPOHZSd1J1NlRSMGxrU0s5ZENyanNqRlAxZGNVOFlIa0E3UXZMMkswWGN6cy1NYk9RRnhIWXVJYktIRTc5VnJUdW1YOE5KQ05naHotWXlBZ2IxZUhSeDlOWjktRW10RUtOcDdzbmZWSnd1b2ZkLUVxTkI2SU5rVlE?oc=5",
+          "published": "2026-12-04T19:21:01.000Z"
         },
         {
-          "title": "Cattle futures sharply lower ahead of direct trade",
+          "title": "Live Cattle Trade Ideas",
           "summary": "",
-          "source": "Brownfield Ag News",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1ZBanBSMWxTc3JSSnJWanJtNzZqWEF1MG9KTXYwdEQwbk5ZcEczWG1tVWQ0OHV2aVl3MzNTOUpxTlNQNVhobEctZGpBdzdTWVN4eXM2Mkk1ZGZnNVZHdkdYQS05bHVGNkN2MDVrdDZYR0k3UVNpdnBQSk9Vd19samxMU1dwQ3JrQ3hzYkJn?oc=5",
-          "published": "2026-12-03T00:04:04.000Z"
+          "source": "Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwckVGQWZHRDNpMU91d1pjYXJ1aWUwMjcySW9IdzBDeUV6Sjl6Y0RPTDNxX2FfdDBySEZ0SDdMbGhuM3g4ZExIS0YxWlgwdzYtQ2taZGFlWGlURzdVYnEzdG1DTk5ReGNMcndYVFpoTmpYQmRrRUE?oc=5",
+          "published": "2026-12-03T22:13:26.000Z"
         }
       ]
     },
@@ -236,11 +237,25 @@
           "published": "2026-12-03T13:21:36.000Z"
         },
         {
-          "title": "Nigerian Food Delivery Startup Chowdeck Raises $21m for Dark Stores and Fintech Pivot",
+          "title": "Egypt’s NoorNation Raises $1.05M Seed as Client Linah Farms Turns Investor - أراجيك - Arageek",
           "summary": "",
-          "source": "Launch Base Africa",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNVA5UmR5TW5iNEp4azN0R2ZWU3piUlRxSlNDXzFMSHVybUl5a3V6T2RfQmFRMjFwMXVKR09WbjNLWGxZVHZNLWp4VzRKelM0eVNMVGFwclZUQ1lSbHRZcUx6N1pQdzRjTU9BSzlPTDlPbVZ1VmNtb18tUUI2eXlmbGhWS0xJd3RVcTlXcUFxOExTcTBMSDliNkFtdWNtS1pUNVlueXpkaE50ZE8zRjllUmxzODFadWYwT3NORzRaeEgtUWc?oc=5",
-          "published": "2026-12-01T06:00:00.000Z"
+          "source": "أراجيك - Arageek",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLXY2SDRnMjZIY3hkTlo5Wmw4MUxJTmxWU2QxZzlTeU5PVjBkR1lRTGxUc3prREhGdUNqaDRKdl80X09leXFvam5MWGp6Rkt0YmVXVk1mWTM3R19faExrYVVMSmtmdjVwOHpGZ2d0SUc0M09MUFZ0YjVLMWpFMFNHM3NsSkIxcUxWLXFIQXVsTjMxZHVPbF80X25BXzZBR3hQ?oc=5",
+          "published": "2026-12-02T10:16:47.000Z"
+        },
+        {
+          "title": "AgriFoodSignals: US issues UPF definition, BugBiome secures funds, Mars & Nestlé advance on regen ag",
+          "summary": "A Leonardo DiCaprio-backed champagne gets ROC certified.",
+          "source": "AgFunderNews",
+          "url": "https://agfundernews.com/agrifoodsignals-us-issues-upf-definition-bugbiome-secures-funds-mars-nestle-advance-on-regen-ag",
+          "published": "2026-12-03T21:10:46.000Z"
+        },
+        {
+          "title": "Speria and Apelie Robotics Partner to Explore Robots for Poultry Farming",
+          "summary": "",
+          "source": "AI Insider",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY0dnd2p0cmJCV1lNenB3OU0wYWV2SVFuVGd6WElQWnZWTE03QzRQUGl0UzAySk1VazNMcjItOHdkOFdfb1RJdlZDNXpQc1d2WF9CUDZmMGZSZ1Rycnh0dDlYQzU3TFdsanNqeTZJaHNpX0xRRzByMEI1SWZPcUFTcVZLN1lsNzU1ZkpQaEQ2Zlp5WjBoRjdiM3l0VDFjRTlla0x6QWNFTjZvU2RjVUY0?oc=5",
+          "published": "2026-12-03T19:58:37.000Z"
         },
         {
           "title": "Provectus Algae targets mass-market livestock methane reduction at A$0.08 a day",
@@ -250,13 +265,6 @@
           "published": "2026-12-02T11:00:30.000Z"
         },
         {
-          "title": "Ithaca startup takes on farm frost with fish-inspired spray",
-          "summary": "",
-          "source": "Spectrum News",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWUJDbng3d09TbkI5MmVSaW9PWWV0bWhtMmFvZk1pQzZzYmlkcjR0d2ZoQzhGV2ljUm1HR2NBcndLMU5nc0xTRmlqQWwtRDJZN28zdnRMbkJRVHVvdmxody16aWptRXZ5bWxjMnNhdjR0ZzhXUko1azlYQmllXzdqWlRZUlBnOVhTRDRjY2hjZ0tHQUJHQTk2TUhhalpudlFxSnk0Y1drOUdWbjdDODB1UHVBU0VYT1JTQjJraGFB?oc=5",
-          "published": "2026-11-30T17:24:00.000Z"
-        },
-        {
           "title": "Finally Foods reports US$2 million seed grant approval",
           "summary": "",
           "source": "Protein Production Technology International",
@@ -264,18 +272,11 @@
           "published": "2026-12-03T08:16:31.000Z"
         },
         {
-          "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+          "title": "Redirecting farm subsidies to regenerative R&D could raise welfare: IFPRI",
           "summary": "",
-          "source": "NVIDIA Blog",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ObjhNVmlvTXdka2E2dFAtdkxDWDhHSklveVdDcTBKRVZNeENuV2Z0ZWRMbkFvcGYyaHpGbGc0eXV3QWw2RUJQZFBEWHR0dFE0b3cwcjgwcDBZZWUweUJPdmhLeG9JOWNRUURPQWRQYUZNeUZfZjVOenl3?oc=5",
-          "published": "2026-12-01T10:07:45.000Z"
-        },
-        {
-          "title": "Agriculture, Climate, Environment, Energy & Food: December 2026 Funding Opportunities (38 new opportunities)",
-          "summary": "",
-          "source": "Substack",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNzBNbEJJRjF1bThmVnczYnVDM1hxeXR6Qkg5UzVXZy1nWG1zcG5IRlhGTkxXMElVUHdral9IdEhiQ1Rsb0E3Y0xqNEFzczNJQjB6aVBVN0JSSVJCdU9Sa290ZkVLQmZleEJ4dGo3STZtakdwU1VHVTZ5emJiamdWRklVVmt3UQ?oc=5",
-          "published": "2026-12-01T08:50:46.000Z"
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQndDN1dkeVRaV0JROTZJdHFPcE5wRktsV0xpZElLZ25KcEh2UHdHZ0QyZnJNRXdyYW04anFwbk9pZzlRcmRCakNSVTZOTUhMXzB2Q2ttM0c1c1NwbjNZQ3BQcnZVSWpxaHhKZkxLMU56cjc0N0pHVmxOU1FmZGF1RExUeF9Jczc1aDFYOFdKWXNFbmFFbUdnWnJiSU04bXFLZzB4ajNUSFFicTNyVUxCbXVGUWM5cTAzekEyUDJ6d2RBTXExNmNpdTlqcWZLcjZR0gHWAUFVX3lxTE1ENGxVcWIxTWJJYTQ0Z1V5dWFKWjFPUU5UaHp3NjdQREdHZ1JWaDl1QUlfdmpUblFfdU1IcDZXb0dVZEdMdm1QUmp1Zk9JUDBUY0NRZl9seFdmRFZTZEFYNm5Eb2EwUVdYcnFsSnFzZFpMd054TURKeVBPVjFMendYMDIxWmlfc1NsN0Fob25ndEFSWnVBVnUzVTEzeWtRTkhXeUFBSVowTGZBOWZOUDItS0hZcnlUbE5KZGlDYVd2YlJTeXZzOTRvSjE3Nm1uWWw2cFpfd2c?oc=5",
+          "published": "2026-12-03T09:28:08.000Z"
         }
       ]
     }
