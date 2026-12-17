@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T21:05:20.483Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T17:56:01.442Z",
   "timezone": "America/Chicago",
   "summarizer": "snippets",
   "sections": [
@@ -9,18 +9,18 @@
       "title": "Software deals",
       "items": [
         {
-          "title": "Healthcare software firm Tecsys to be acquired by private equity firm for $622 million",
+          "title": "saas.group acquires London-based SaaS founder community StartupSauce, its sixth acquisition of 2026",
           "summary": "",
-          "source": "DC Velocity",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSFFwZmY2cldXbHNVRDI5N3l2OUJDdzM5dlg2bTZWbTNDZnA0UkktX2dMYkFuLXJuNEp0YmNhWDBrSGhsVnp2U0o0ZnNFMXgxb2x5VmdkZFNudnJpYWhkV094Mjh3QzVVdjh1eWt5WGdvX04zeHEwdy1pbEN3dlJZQnRrT0pkRzdXSjMzeDA5dm92VVlBWVZOR3BRMGh0djJacl8yUmF4U21OYk9VeGI1bExsVjRkY0VEMkpXYnBSMkN0bk5pYlFRRVBLODJRZGllOHU2dEZn?oc=5",
-          "published": "2026-12-15T21:46:54.000Z"
+          "source": "EU-Startups",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRkNPT01oRDNEWnJYMUJsbTdxcEh4T0xNdGdfMTZKYzRuTy1ObnZ5eXVNMEZhOEZ4Nk41ZFNHMHZ2ZzcwWTkzcTRsTjFySVY4YTltVndMdm1KQ0lVbm5lQjBnV3ozbWQzWUFyWlQ3MDUwTXFyNnNvNXo3R1cyblQxSnk1emxydkxwSWZMZVdaemtiWDNwR2VBRWtSdG9FaEtyQlEyYXVjQVp2ZnV1dU0yVHpqUlJHZzRPdEoxa2piLURfT1hyaGhHTFZJaDhUT0lY?oc=5",
+          "published": "2026-12-17T08:40:23.000Z"
         },
         {
-          "title": "Genesis Automation acquires Bradenton hospital inventory software company​‌",
+          "title": "Romanian tech group AROBS acquires German software company Carl Zeiss Digital Innovation",
           "summary": "",
-          "source": "The Business Journals",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcWpzTy1pUURvTExveUZTUlNGQ3VseWNkaGtGSTk5SGNIVThDb2psd3lJU05hYUlnTWt3VWFHTVBDY0UxRVdsaVFDOFVXeWF3WjVMZDdfcE1nZzJDNEU4Rl8xQ0lCZnZJV1I1NnFydFdRaDBfRGMwMzk4aFNzalEweVRVMA?oc=5",
-          "published": "2026-12-16T17:03:00.000Z"
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXRjOXRsTGk1S0JhM082eHlZNFJpVTJVVzVGYTVHOERxbzFlS3AyMEdMYzA1STlsU1pnYmdCZVBjazVUTlMxd1Z3aHd6U0VKNmJ6WE5wclktazdrT0w3WFZJLU5TcTRVR2lheFF3T3lnSTB0RTFqbGdmOWlEYm5RS01MdFNKYS1wLVZNZ2hQOFdpOUh3andfUlRhYw?oc=5",
+          "published": "2026-12-17T10:06:13.000Z"
         },
         {
           "title": "Glow Holdings Acquires Quantum Stratos Mining Software to Enter Mining Technology Sector",
@@ -28,6 +28,13 @@
           "source": "citybuzz -",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWjM3V3o1andHMC1BRmE5UTRqendDNXNlX1VyY1hZZVRNVUtsaDNqRjZYOHN0ZWRLRGtTS1NzV2tsaGx3akxkMXh0WndTSmdWTDFqdFhzblZwLTdtdlFuMlMzLXN0NENjM09rcnlFZ0FETVZqSHczSmpOWmllOG1hTGhmZGx5ZVQwQ2hDUmRKdGhBQU1Fbm0yUTRldzlqSEhmODQ4NklhU01aNW84dnZLa0UxYWdwdzFGUjNXYlVSaFpXZw?oc=5",
           "published": "2026-12-16T17:48:15.000Z"
+        },
+        {
+          "title": "Genesis Automation acquires Bradenton hospital inventory software company​‌",
+          "summary": "",
+          "source": "The Business Journals",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcWpzTy1pUURvTExveUZTUlNGQ3VseWNkaGtGSTk5SGNIVThDb2psd3lJU05hYUlnTWt3VWFHTVBDY0UxRVdsaVFDOFVXeWF3WjVMZDdfcE1nZzJDNEU4Rl8xQ0lCZnZJV1I1NnFydFdRaDBfRGMwMzk4aFNzalEweVRVMA?oc=5",
+          "published": "2026-12-16T17:03:00.000Z"
         },
         {
           "title": "Replit Acquires Cline to Accelerate Enterprise AI Software Development",
@@ -49,13 +56,6 @@
           "source": "Business Sale Report",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYUhaWWlGdXNaQ1JwbnVCZnJwbFFjUG1PWU84eUdKalFTcXYwaEV0SHdrdGFTT2FXRlFHRkpFYVFYaTdwTEJhcTdzT3RFcFZOUTNIdlJBY0VzVklHWHpLd0I5Q2lQQlVCRjNvVGNTRDNILWNXZE0tQzJGeGhNaUdkd0o2R2lVUGY3RjVpN0tabTBFOEVlODZHUm4zWWxuYkNCVC1fVHNlbnRwYWJJOUhHSWgtcVfSAbQBQVVfeXFMT1I4X2oxSGhvckI5dUtuellXemhOb3VGc2JLUThmS0hEdkxmMEFSamZrdktVb0hhLXh2TzExQ0FRaDNTTkJGek1KMi1ldXdxM2hicGRVYmRTSFJCX09ueHY5V09NTXJGSTZmWHBmNm1VMUVNczJ0ZklSX0ppdEh6UWhRa0MyUkdBX0cyd1lVOS1wM25pNzF5VkhuTmFvNzd6ekNEUmpGNDdleGJKV3ZyMTFFZE54?oc=5",
           "published": "2026-12-16T10:05:22.000Z"
-        },
-        {
-          "title": "US software firm LogicMonitor acquires AI startup Openlayer",
-          "summary": "",
-          "source": "Tech in Asia",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS1BaYkI4ZWhTYUxCRzRVWi1xR2FoYV9fU0pmTUwycEw3ZXFtWENCZkRJZ3MyVjB4NUNoelNZNzdUcDlWRFFNQ282UFlMZXVBMzRGMlV3Z3huLW9VMFZxRVJ4MDN0azlVdjdzVU9pNTFfSlgyTWQ1Vmk3QWlWNGJsd2pXVXJqVGl2SHVYekZON0pkdw?oc=5",
-          "published": "2026-12-16T05:30:00.000Z"
         }
       ]
     },
@@ -64,53 +64,53 @@
       "title": "Distressed deals & M&A",
       "items": [
         {
-          "title": "Brightspeed files for Chapter 11 bankruptcy, secures $2.5bn restructuring loan",
+          "title": "Cable operator Optimum files for Chapter 11 bankruptcy",
           "summary": "",
-          "source": "Data Center Dynamics",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLVhhQ1JEbUtFNVNZLWxDTVJwcmR3eV9qNFBIaDlHb3lpU1NPNUhVLVRpOWlRZC1Va0lvZTRZNUxXbnc2LXFvb3luWUo0NWVGTVA4ZExFODYwUndYT1hFQW1hMmQ5T19NcHI5ZlZ1NGJ0a2J6VUpPYTZLUGFyN0NtNDZyMmF3WGNFY2hWZVhYN0xsWGJDZDh1QUdrcWwyUlJpYVFXajBOV28?oc=5",
-          "published": "2026-12-15T22:49:57.000Z"
+          "source": "Fierce Network",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN3hOX0ZEQnIxUnJEMlVMSnJ1LUZKRVhVNWtVZlZINlJZUWcwckRfaXdWSEVVSEJaaEN6emR3YUtwM3ktVXRqNTJCM1psaHJEbWVKcnVjcmZ1M1NjSmduYVBubVZiVzRKbVpXQ2hpVms1RHRod1doQ2hkamtGTzhFTk8wWVBlMk1mMlNHdVB4UjJacHBhbEE?oc=5",
+          "published": "2026-12-17T16:50:57.000Z"
+        },
+        {
+          "title": "Santa Barbara-Based Mattress Company Files for Chapter 11 Bankruptcy Protection",
+          "summary": "",
+          "source": "edhat",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RaHlZeEc4R2pQa1RnaVJBLVR0MTFYSkVVMzhKQUZnb0I1ZUlfb0M0UnpiOEJVWkFFVDBMb2xuYmlyLTFTVDB3dmV0UTR3R0VDOGNFTU1DdzlOQVhTTzRfYnJ5cWRkRFdjSzZIVTRROVc?oc=5",
+          "published": "2026-12-17T14:09:13.000Z"
+        },
+        {
+          "title": "Major Telecom Company Files for Chapter 11 Bankruptcy While Keeping Customer Services Running",
+          "summary": "",
+          "source": "Whatnow",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSEhQakZicVZybUtQUGMwenluOFI1Ulh6SHFhdTMyY2dHaTc4TlpzWTNkZmhlVnZyMVM3Z0hiVDVYSzIzN2ZSYk5ZY3I0aVB0ZkNXcDF1S3R6MjNlWS15TWRjc0xzcVRDMmF0eHdVRURPbG5DbndhOHpVVTNxVWx1Ui02WWl2V3QycXEydG5DZHdnNXRxYUU4V2h6TQ?oc=5",
+          "published": "2026-12-17T14:44:48.000Z"
+        },
+        {
+          "title": "LiveWire Group files for Chapter 11 bankruptcy, secures $9M financing",
+          "summary": "",
+          "source": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTjd5U3BEMFd6QVFRN3pGLVdxdnNycjNydmVMamtiUC1nY2U2MHY5RTlVZnAzb0pDYTRnVzFhTDRXcGFybFIyUVRyRGxCd042Ykp4SWQ3U0UyNWVLWkprdi00dzExWEdnd0FPa2lKT1NXMXNGOEtkLVJXSlFsbTk3RUp4WjZhQ0Y3YmFDckRCN0VpSGo4WHQ4ZTdzRE9FdkwtRFk4QXVlSTk2WVdMZTYwdHYzeEpabGV2UVhza1E2d1BWWFF0WWVtR3hfaXA?oc=5",
+          "published": "2026-12-16T21:45:42.000Z"
         },
         {
           "title": "Annapolis-based Hats in the Belfry files for Chapter 11 bankruptcy",
           "summary": "",
-          "source": "WBAL-TV",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbnUzc2Q1RXpqeG9XSk1xVWFQYzRPS1ZWZktpbnJGRzNUTGo3U0wxWjFvLVJ5Tlk2LVJzVmxLdmJydlNNMGdCQzhaX1hUT3pSaTNCUXd1NnduTjR6T2tTTjFsREU0TXJoQjJ2NVJ6b0VFcWhtdHhqTnByeEktb0hjRXM4VjNKZEJtbkI5MVcyOFkya1FZ?oc=5",
-          "published": "2026-12-16T19:53:00.000Z"
+          "source": "WBAL News Radio",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRHlqbmNuYTJIWHBvdzBES0V5bVNJNGNBYURQV3NQb0NDZ1p5Rk1MVkFaUU9pMWEwV0VkQ1NlWkQ1QlRZZGpJN3NYWFBRcUk4XzVTWDd4N2RRTDREMGJ2OFhIT3V5QVVIM0dxX1VqenFYY1VQOW1uNzNIZW5SaVhYdGROOTc3OS1kVW03MmtuOUc?oc=5",
+          "published": "2026-12-16T21:14:31.000Z"
         },
         {
-          "title": "Another major mattress brand files for Chapter 11 bankruptcy",
+          "title": "Floyd Mayweather is being pressured into bankruptcy, and 50 Cent couldn't help but take a shot at the boxing legend: 'Chapter 7 is you broke'",
           "summary": "",
-          "source": "TheStreet",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT1BvemNJRUgwc2l3N1Y3Zm9seVhTbEQyeU9zdDdXbUpFeEJmMWRHOWlRRHpEOUxoVmg3YnkyYmVtVVBpWmhWMVZLR09yNFhVS1liVThFbXhHSjBIZnd2cWZ2Qm1jWUtHY1dZUWJqQkN0b2VvWlEwNUotREJoRjI2WlhoWXplWTJyZUk3OGE1VQ?oc=5",
-          "published": "2026-12-16T16:17:00.000Z"
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNkp2bTZIaC1WMGRCOWJ1SGxGbE9md1AydWgxR0RacWlmQmdyOUhSazdkbVpVYUMxVE1zWEYzMzUwNmhOR09KZVdYa0xVS0dPbjZMRk9QWkw0SFA3RjJvdG8xZUZTcXRuUDJOMXdmZm9iZktyVS1VdTlNT21yNHdlb3ZpQkxmbURyaHpucjF0NWhZSEF4eUhuRXRPLVlDNC1I?oc=5",
+          "published": "2026-12-16T18:00:00.000Z"
         },
         {
-          "title": "Caesarstone Files for Chapter 11 Bankruptcy, Secures Up to $35 Million in Financing and Warns of Limited Shareholder Recovery",
+          "title": "The Third Circuit Court Of Appeals Affirms Structured Dismissal Of Chapter 11 Case, Holding That A Structured Dismissal Can Deviate From The Bankruptcy Code's Priority Scheme In Rare Circumstances",
           "summary": "",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTRGN2JNSXM4M0pPSE5ENG5fNGJfNTNWZnI4TjU1RHpURUJ6ZlltMV9FTUVVNDF0ZEFLZ2kxbGphdEsydTBiN2NZZ3FfWFR4QmpQMkt0VXJzeE5xQ1JBM3RLRVYtcG5aWHlyMHBWYk1WekZ3dTFpY0xIZlZ3aW1ad0RhaTZPLXg2NUI1amljTFNMaG1UTWpVVGdQX2xZYzQxN0JTQTFaaw?oc=5",
-          "published": "2026-12-16T15:26:17.000Z"
-        },
-        {
-          "title": "A 1987-Founded Aircraft Maintenance Company Files for Chapter 11 Bankruptcy",
-          "summary": "",
-          "source": "Whatnow",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmIxUnppNnZKN2RKeDFKemR3cGkweWp3cUhTc3ZRWWkyOEFBeHVqN0xrWG1kbTROYVdZMTVGVElQU2pzVFhrb01pM1lXTk1xMWV1dGxxS2tTU2w4WXZRM25vRVJTVjZub3FZcmpicjZsZ2ZYRDUyZ0JwZFVXVFlwWUs0czV5RmNLYm90NGdfTHIzMnBWckpGVmU0VlllOS1xb3RiNURRdHlxeE1EeEZsM1hB?oc=5",
-          "published": "2026-12-16T11:10:53.000Z"
-        },
-        {
-          "title": "GameTime operator files for Chapter 11 bankruptcy again with $4.3M in creditor claims",
-          "summary": "",
-          "source": "The Business Journals",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWcwQThzdks0YlR5UUpvcmlTZ1JoVjBXVHdGTUJ5MUEyUGJna040Q0RYUFZURDhfdWdwUzRHTTVGNFBaTnVIcW5udlF6X2FqVXNOT3BYQ01Felh3RUxVSWJ3OWJJeVNUcWVrWFlnUHk0X2FIWUN6WGNSc3VlVUFZVHBFU29Ld2NzUjBLalhtNnNxTS02azZUeU81dXo2clJ2RjU2VFROVXdOVk1OQlI0Mg?oc=5",
-          "published": "2026-12-16T00:34:00.000Z"
-        },
-        {
-          "title": "Brightspeed declares bankruptcy, but will continue operations during Chapter 11",
-          "summary": "",
-          "source": "Fierce Network",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWFJNN3MtUEdQem9MSnZ3eEgyVlhJS2hlMkFmYzNqd1BGN1dZcFd3YWRFbnVjUFZVMGlFa05MRGpRSE5tVVRiZXYyOHBxYXJVQUc1dmMzdTJCWTFrWllaazdqUmdoMEhha2NocDBKS1hsUHN5N3FJWDh3U19rVnVQNkxkT3gyemhWNHZtdHFhaFJkYWhGUlFjR25SVW9FMnN4M3RNWEZJcU5pT0lsSmtJczhPWWJjUQ?oc=5",
-          "published": "2026-12-15T21:30:08.000Z"
+          "source": "Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQdHpUOVkwSWhmTDJ2bE9YbXJQT3U4NXNSSE5KMzhyNFJXSjNMVmdWVFhOQm05SEpEV2VjV2VneXZpc0VpMlFYeHA1UEZmY3haUGpvdVMyMDcyd1NoSWI0Wk9paVlPYUZWWXBqUDg2ZDhTenlYWWYtUFVoNnN1NG5mWC1SV25sQVJiX2w1al9laTVhcmNsOTMxd1N5Rk5hR1JNS3hVd3hDVllzOVVwSW9jOTNYODJXS2NuTjVRaDMyVHhKenBvY3hzdVB4QlYxRkwtQi10ODJtTkRNbkNhQldaV3FRX2RjMm85elVWTzhiRy0yUDhsSU9oenVBbkJHT0ZIQmhYN2NZbjNPSHZoMTVuUUs4aTdNR3dWYVRQVkljTFlzZ0JfS3ctdUE3LWVJQUtjXzRmZWJnQVJic3VqUHZ2MURWb2twUnQ2RTdSeTJzcFdmTWNhYnFOaHBGellSNlRtWXpleVpWaFVQM3NnNmNwZGtUOGlzS1RCUTl6QVBkYndXU094Zk1fZERuMnlQdWpseW5KWUpxZw?oc=5",
+          "published": "2026-12-16T18:03:30.000Z"
         }
       ]
     },
@@ -118,6 +118,20 @@
       "id": "regen-ag",
       "title": "Regenerative ag & grazing",
       "items": [
+        {
+          "title": "American Farmland Trust's Resilient Grazing Network Connects Ranchers With Mentors and Financial Support",
+          "summary": "",
+          "source": "RFD-TV",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaFM1VURCQkRZRXJVUlcxcDVMUEdzMTJsdUVaT212MEJWd01kbzZxT0VoVkFMNDRjUWlaSG5UUW1GSkZkbWI1d2hRX3hzYTEzcHF2dEk1emdHTGFwZThpdXN2V0F1OHZGOW0zcVNSN1VfV01SNkt1cERJSDNLb2dXUVFSUWN5ME9yaDlrUy1nMlQ2Sl85TllZX0hJNF8zZmFhUk9ZVW9WbUJoX1MwZXNUWUE4MjBFaThtR2pnMFhHSGZIWU0?oc=5",
+          "published": "2026-12-17T16:26:10.000Z"
+        },
+        {
+          "title": "Rotational grazing: For the good of the soil",
+          "summary": "",
+          "source": "Beef Magazine",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOajZSenVZV001QkJfMzJYWEg0MzBwZUc4ekNMbGdzVlVNSlBjUy10UG5ncG90aldzR2Nia0V2dGJ6UWRjbXFZSmpDM3U0N1hPZDlfemhRS2JtNEx3QmM2VnhabzNDcFlGTGlnMzdFNUU3S2ZUZGNlelhaX3ozZVFNbnNqYW5zQzd0ZzBLWG01bXY3MnZaUVl3TEZHbjZTQQ?oc=5",
+          "published": "2026-12-17T15:11:15.000Z"
+        },
         {
           "title": "Can Seasonal Cattle Grazing Benefit Arkansas Farmers And Ranchers? NIFA-funded Study Aims To Find Out",
           "summary": "",
@@ -133,39 +147,25 @@
           "published": "2026-12-16T10:53:31.000Z"
         },
         {
-          "title": "Crash course in soil health",
+          "title": "Can APAC turn regenerative agriculture into mainstream business model?",
           "summary": "",
-          "source": "Farm Progress",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YamVMOW5kNFdyaWYtcmxYZmdqSldhRjlIazJ2bndINmpONkN3VFNXM2JfTVhabV9meTdETW9NdTYxeE5EaC1hVEZvaGUzM09DY3dJbW1JZDBFR1dKVHFieUdELWVCeEVaRy04SERpQmFCQV9GOWFV?oc=5",
-          "published": "2026-12-16T08:06:20.000Z"
+          "source": "AgroSpectrum India",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcy1LZDB3RERNZHU3b1JYcUQ1TTR4NVM1SGJEWWxrVHJDdi1pWC1FVURhZ1dXTHlaQURkTDN3RGNBcVJTdWw5ZnF1ZlBwUUd1aUVjcGtONE9ycGhSbHVSTFZqZ2FldXI0N1dpT1pqYjB3dzhzcHlMaWkzUzJzTWhzTC1SVlpSYWJFT3J6MDZPaFhhOXRXckIzRWlpNTgycXJOM0p5ZEp6UWhZS0tmLVo0ejJKRTFjOU83bm1wUFdlZG5UUQ?oc=5",
+          "published": "2026-12-17T15:24:58.000Z"
         },
         {
-          "title": "McCain Foods and Lincoln University Open Regenerative Agriculture Demonstration Farm in New Zealand",
+          "title": "Managing by Grass, Not the Calendar: BLM Finalizes Landmark Grazing Rule",
           "summary": "",
-          "source": "PotatoPro",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcmFtZFkwR240aW5WOTl5TEhxNkttMFp6UERWZHR5WGIzbkh6QU9zQ091VktPb3JWMTNudnk1eHpXQ3REQ0NRSHFrTGNreG1feHhDcnRPWWdDQjA4T1E2dDM0bjl3NW9NVVpOX09ocHVteEZ4c1plYjVTd01NWmZnOXMwcjR6ZGlkckR5UnlOa09weHQxaGtpVE0xYy1DWDltT2ZOcnVqQ09BMFo4Z25CN1NaSDBmR3RaUnlKbng1NFJxLThVY1E?oc=5",
-          "published": "2026-12-16T06:52:02.000Z"
+          "source": "Drovers Magazine",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQWdub2lvVExTNnRKSk9XeVN2WExFcjRjVUNqbHZMd09hNlBwdHYyQmxLSVVwR0dBNDZoOU1JT1VBVkJsUEZGaWMtLUFFZFZWYk5xdWM4dURZbmVhMzc0WmdxUXBvNnlzbUxNaEl4dU8zNFlPUVZfbkhNa2ZVSm0wcWx3dHJrUHVUMFRSWG5JRDR4VFZNZzRF?oc=5",
+          "published": "2026-12-17T15:20:54.000Z"
         },
         {
-          "title": "Regenerative farming must make financial sense",
+          "title": "Danone, Mars invest $2.8M in regenerative ag program",
           "summary": "",
-          "source": "Farmer's Weekly SA",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQTFRZTZocFUxUjgzRXhLNDRHWU1Wanl5ZnRtRF9TZzZ5R25ZNG4zVHdNTWpLczlGTkYtejNOTm56Ym9UMVc4WnNrUlV0X3ItN3dHTldtSWlVbFRXaEhzd2w3dzRrNnhGVXZTUk0zUG9DNmY2QUNIYURXbzNoYmQtbHFoUkY3TlBsb29sMExKUmtwbU9ZWGtLYnQzN0JJNElqcVdFVQ?oc=5",
-          "published": "2026-12-16T03:00:01.000Z"
-        },
-        {
-          "title": "Wednesday Women: Kesh Mudaly champions regenerative viticulture",
-          "summary": "",
-          "source": "The Shout",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUt3S3ZfNk1IUGdUUVFQSjc4eVRsb0g4Z0tiRUdVbXNGaVp6cmhXeDFsUGtaX3dPVHQwbXRLalFabTB6TVFUZlBEUlZUUHpzeUpHcWIwZkVpdTFhUkFuaFpZNFlBU1AyNlhrcHlQaWhlNUppckdtNm96STBlWFYyYUxMZVgzR1RmOFBtZkdrMFA?oc=5",
-          "published": "2026-12-15T21:14:00.000Z"
-        },
-        {
-          "title": "Explainer: What is regenerative agriculture and why does India need it?",
-          "summary": "",
-          "source": "DD News",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejA5TFNMQkhGVW5QXzh4LVdOTHV0bVYySDRRSGV6dUFZNUNVd0o4b3cyaFA1aFpwTGJGQlF0SmhZTmw2cFZqclR0aUZacDlaVkRPSkt1SEF2YkhObUp6MzlDZ0NVeWhHZ1l1a0dSdWV5cTBaay1zTE8zeUZrMnI5WE01MHk1RW9FOVlTZDVHc1haLXp6d3hIcTBhWQ?oc=5",
-          "published": "2026-12-15T18:20:20.000Z"
+          "source": "Food Business News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaDdQUEFhSkkxNksyU0M4X0hwQ2NiYk1heXpGTmdwSjNhQkpocTdTS3JHSUpyUTF0dnNJZERNdUFHaEo1MGFiRW8zeFByV2xMczdnTTNuak9lNGlYcDZBVUp2UHFhNXRIdDBzSUlHbzNrRGNKVVRzdDI0VVBqUUVGVXhrZ0o5VDNzLVNmX3NSQ0ktNTF0UjY5eldIQzZhUQ?oc=5",
+          "published": "2026-12-17T15:06:16.000Z"
         }
       ]
     },
@@ -174,6 +174,13 @@
       "title": "Cattle & ag markets",
       "items": [
         {
+          "title": "Live cattle futures fall on weak cash, technical selling - CME",
+          "summary": "",
+          "source": "The Cattle Site",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdjhDeDBQZnV6OE10RHgzZUVwMjZ3d2s1VFQ4ekcwM3I3M0VvVUdReVJZZ0ZZVThtUkthMGhRdXBXeHRvRE9RcGYySUo2Rm5DYkU5N05wY2MxLUlZR2Z0Z3h6R1VYMmdWWjVsS1VkbWZDVkVYU2o0ZGRtbFZFZURFXzA2VnFOZVE4a2NyUEtobjctMjF3c180SzVB?oc=5",
+          "published": "2026-12-17T13:19:28.000Z"
+        },
+        {
           "title": "Live Cattle futures held near $220 as feeders and hogs fell.",
           "summary": "",
           "source": "CME Group",
@@ -181,46 +188,39 @@
           "published": "2026-12-16T06:10:38.000Z"
         },
         {
-          "title": "Higher beef values help cattle futures rebound",
+          "title": "Feeder Cattle and Lean Hog Futures Extend Declines",
+          "summary": "",
+          "source": "CME Group",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaHJhYXRGSmxkdXhKUVlsS21TU2xfbGhKNVVZWjljUFZNLUZkZGxNT2tQbjZUT0pXQlZPdDRTWlVGMWcxYzdtY3dmUDJQcE5fX2txaTBQdTgwQnFLLU8xckswRDU5aGVBN0NOV2pXaDRDN1FTckhQWHFlMFN6ZE5lbWlObGtXcmhMVXJaTGlQUWVVMnpTMGxOaDhEZDNValBUZkF3Z1RfZElFSGFyZDVkSQ?oc=5",
+          "published": "2026-12-17T08:09:20.000Z"
+        },
+        {
+          "title": "Wheat, corn and soybean futures fell in Chicago on Wednesday",
+          "summary": "",
+          "source": "УкрАгроКонсалт",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd2VDYVN2TXc5YWxwWTNpNnBUTEJUc1JGazdlajRHd2piZ0lJZWJ0d1NEM0s1TXNmaGdkTFhvUWItZ1NHS0I4QUZvbHNvUmgxVHhOMmZsUjNRYVhwWWo5bVZUN3dRaGk0anJYTU5QQmhtR1o4TU5UTWZveUpJTF9BTm8yb0RDMWdKd0VqV3NSVm9YRHBrZ3NSa0ZtVQ?oc=5",
+          "published": "2026-12-17T11:14:29.000Z"
+        },
+        {
+          "title": "Dollar Hits 22-Month High: Why Wheat, Corn, Cattle and Gold Feel the Pain",
+          "summary": "",
+          "source": "Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2t6Zi15REpfNFNpNkx0SXFQeENWeXRURy1KT294SjRCSTVnUmIwRnN2OTAzQl8wZ2N2UkZjcXNoeFNDcnU1TzF2LTdSVkJmQ01aUmhFMngzUXpPNnhCWDdGMDdMREUwSmVVRmo2QUtLamx0QXFFdkl4WjlkT1JrUUtleTloWFA4ampLWmtnbU02dENIeTAwOWFDa1BwTEhiZ190VDB6eTl6YnpOd2kyQ19sV0M?oc=5",
+          "published": "2026-12-16T23:25:30.000Z"
+        },
+        {
+          "title": "Cattle futures mixed watching direct trade",
           "summary": "",
           "source": "Brownfield Ag News",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHY2cGRYb21nU1U5akk0bEZ2TThkbDNuR2ZSYlV4cDRLSWdHY1V5b2FPRFJ3QnFhdUFZYXRHTGI3czRNUnQ5bzZweDR4NlNNRW1Xb1RBZ2U1ZlFJYWx4WVpDTlVyMms3VF82UU5vUTFkbzJLOEV1T1o4ZE9NUkRNX3hjZTRuLW8w?oc=5",
-          "published": "2026-12-16T01:14:09.000Z"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUhQNS1QUFItcUl0bXkwazBId19Ob3R4bEtSSkhDdWJNZmlKcFNYMDZEbmk0dmFnWGJPdVVZNmVLaElyY3lXNDZ2U0ZNcXVKTlM2Sk94LWFSR2paclFOWGwyRDctamZNbGowX1Fra012N2NVTGdBemhLR1ZxS2ZGb0E4cw?oc=5",
+          "published": "2026-12-16T23:58:44.000Z"
         },
         {
-          "title": "Live cattle lower heading into Friday",
+          "title": "Cattle, hog futures move lower",
           "summary": "",
           "source": "Brownfield Ag News",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndEtBLVVneEgxRUYxQlhvVU0wZHZyVW8telphYl9EcVdmc1licHZhem9sbFc2REREejc1Z0llWlJqbWFUU3hFX1IxQkpwcjlsdTJLdFc1ZDhaRl81dS1UX21ibDFTbnk0WEw0NUZLV1BEYUwyWXc3TWVueWs?oc=5",
-          "published": "2026-12-16T02:45:17.000Z"
-        },
-        {
-          "title": "Beef and cattle trade dynamics continue",
-          "summary": "Exports show signs of recovery as South American imports surge and Mexican feeder cattle return.",
-          "source": "beefmagazine",
-          "url": "https://www.beefmagazine.com/market-news/beef-and-cattle-trade-dynamics-continue",
-          "published": "2026-12-15T15:14:46.000Z"
-        },
-        {
-          "title": "Cattle Extending Slide, Despite Beef Strength",
-          "summary": "",
-          "source": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjl4VGFOTzdmRUN3cnlBOUIzdXdyOUFKT0VOMlB1Z1JBSWt6M08xc0NZUUN2UTBlQXhORXJTNWVwLTlUamhUQjg2YlJFaUVNeUtXQXZFbmNta3ZNblRhdUpmd2NCUC12Q3N3cGcwbzVXSUpBajRweXEyZzhQc0JHZ19n?oc=5",
-          "published": "2026-12-16T19:58:00.000Z"
-        },
-        {
-          "title": "Soybeans Slide and Corn Sets New Contract Low, Wheat Closes Higher | Tuesday, Dec. 15, 2026",
-          "summary": "",
-          "source": "Successful Farming",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ3k1ckVINFJMbWJobzNuRFcwS3ZhSDBCS2xJd050em5aRTR4ODRVY2F3SVEwSVRfSS12aXVPeVlYQ1VGNi1nbVkweU03SGNTNnhmZWRpZ1ZMY0ZkeHNxVWdEbWpZeVY2WW1xeWVkdjRZR1BPYVlFdVFOTFVwc3FvQ19kVEUxalcwc1Z1UnBTQzRGa0ZnQnZsQnp3bnlDRzd2NFVfWDNZREdsRmtpX2VtQnNXa2ZaM2FwSmZJdU9GTEFTVE0?oc=5",
-          "published": "2026-12-15T20:21:33.000Z"
-        },
-        {
-          "title": "Corn Holds the June Low, Cattle Rally Fades: What Grain and Livestock Traders Need to Know Tonight",
-          "summary": "",
-          "source": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOYjg5djBOMEszNnhFa3p2YWszWGM1VVZNU3FHRV9rZDUwdVhhd0dlZzZSaC1qeXd0MUZqU0FQYnNJZHhYM2IyWDdBQ2JDeWd3VGxvNW8xazBWN3BlazF4YlhORHBxN2JuaTZWakNzMkNIaFRqNVI4WDEyRDZBNVpLSmtyaWtUZG5YYVh1RW1jdjktbmIySGZsZHlraVlsbXhGUURlSDl3YmxGODA5dlAxODRwNkp4dHMyNFhZWWxTTXIwM29VMmFoVExncVhwUWF6aEVCYWhwSGZDYmRSMVRoYlk2b3I5dkhoYUx2N2NlbkJob2VaVGNBcEhtREhLYTdjb3hZVWJST0hFNGpvM2Z5ZVRaYXhqQQ?oc=5",
-          "published": "2026-12-15T11:03:57.000Z"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsdzJMMmUwRDdkNVp0VjhUNm92bDZaekFVR0U3b0NYa01WR2lCM25xcTRNd3hmbFdncGdrSXp3bzFPM043ZC1TZV9CMGZtenJjWlY5NFd2ZThDdm85M3czbW8yclhfdU5GcHQyUmhfVDktM1E1?oc=5",
+          "published": "2026-12-16T21:43:41.000Z"
         }
       ]
     },
@@ -229,18 +229,11 @@
       "title": "Ag tech & startups",
       "items": [
         {
-          "title": "NC State startups pitch ag tech solutions at Seed2Grow",
-          "summary": "",
-          "source": "Farm Progress",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRWNoMnJWWUxMb3p2bWFmUVl2VXl5VVNvMTFOYXBZcEFjcGwzaHI0UHllU2FGc3RQR3Z1Z0N1SERoUFFucF93Y1I3eUp4c1EwZHR6MEYxYjFlU3VEOVo3cHpmMzVMVU1VcGFrOHNJbG16ejdybG9hYWRPeTJVYzNLdGQ4S3o0YkVySVRvT0F5QUlVdEtQVlNkTWZpblhwLXVuanl2YlRydjdKTEZxWUxrM3I3SU8?oc=5",
-          "published": "2026-12-14T07:44:37.000Z"
-        },
-        {
           "title": "Hermes Vision raises $1.6M to spot-spray weeds with farmers' own drones",
           "summary": "",
           "source": "Dealroom",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZkJpeHp0MmRWeGY4eGdkWjRjZHVHdE9LN0pZRlhtbFBiZ2VwVk85TmF6V1poMGpoeGxxeE1pcV94TUp2TG5VTXBNZWpBbzNSRlYxQ1dxNkJmNXlVaUZLSnU3RW5ob1R1blhDcnBNdVo0akFZSkRTYThmX2NDMlpfSnhCQU1RUkxwMC0tXzVxdnlndWxmZVBLZWt1b2pZcmo1SS13OVBR?oc=5",
-          "published": "2026-12-15T14:43:31.000Z"
+          "published": "2026-12-15T05:53:08.000Z"
         },
         {
           "title": "LG Sinha sets 2036 roadmap for SKUAST-Jammu, calls for 1,000 farm-based startups",
@@ -257,11 +250,11 @@
           "published": "2026-12-15T20:01:00.000Z"
         },
         {
-          "title": "Reservoir Farms tests ag robots on real cropland",
+          "title": "Farmers National Company Acquires Heng Farm Management",
           "summary": "",
-          "source": "Farm Progress",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYmtnLS1tZVppTjRjOGZ6X2VkMGhBVG1tUUtNdUZCNlRrZzhGcWdlcHBqTExwRlVibzNVbS1rWnpXWUdSMG9vTnBhazRoN1ZzVUxFTFFlcFRDamhlUVY1U29DZ0dFdmJzUVZ3R253SE5HVGNEUnBsQ21GaWhsUVFPaGpJdDh5QVNleVZJUGs1c000QjFC?oc=5",
-          "published": "2026-12-14T16:32:11.000Z"
+          "source": "Global Agriculture",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2RKcjZ6dXdwQUxiZUZZMXQzTVpMOThJUzd4RDE1allNLURyS3dlWURUQnhIcGFiUFdiVGphVC1nTkdyWXVOb1RjOVAtcmRaREd2UEx4T0E3aEt4cEdwSEFLQ0FySFQ3N0ZZV0dvb0ltakVaOUxlRlpXNkg2elZ4U1NDVk9Ock5wMDVJUG9CYTh0SkM2Z2FLSVl2R2t3ZmViRmZJRGE5dkhsa1ZBdnNz?oc=5",
+          "published": "2026-12-16T16:04:05.000Z"
         },
         {
           "title": "Instant Solar Farms Are Coming For Your Fossil Fuels (Just Add Robots)",
@@ -271,11 +264,18 @@
           "published": "2026-12-16T16:36:19.000Z"
         },
         {
-          "title": "Farmers National Company Acquires Heng Farm Management",
+          "title": "Testing before investing: Japan’s startups urge agrivoltaics trials to reduce farmer adoption risks",
           "summary": "",
-          "source": "Global Agriculture",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2RKcjZ6dXdwQUxiZUZZMXQzTVpMOThJUzd4RDE1allNLURyS3dlWURUQnhIcGFiUFdiVGphVC1nTkdyWXVOb1RjOVAtcmRaREd2UEx4T0E3aEt4cEdwSEFLQ0FySFQ3N0ZZV0dvb0ltakVaOUxlRlpXNkg2elZ4U1NDVk9Ock5wMDVJUG9CYTh0SkM2Z2FLSVl2R2t3ZmViRmZJRGE5dkhsa1ZBdnNz?oc=5",
-          "published": "2026-12-16T16:04:05.000Z"
+          "source": "FeedNavigator.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT00zV0pFdTZQY04wdl9wVTBiZG4xLVJNNE9PZ25MOWpraVRPU0g4SUF1RWoyWTBoQ2tVelpQWVBrcWVHVWhGYXdjdUhKUkxTOHhWUFpicTVMdllsWGhkanhTV3dkNkhMOHBVM3JLU0p4Q1RmUFViNkM5QXM1YlNJMVUyckJ6dVB2OGJxRnBwMnRMdTJUT181RElycUFCclc1VlM2cERTYnhEdUs3ZVZrOHVCLXdWRHo5ZkJmSA?oc=5",
+          "published": "2026-12-15T02:03:30.000Z"
+        },
+        {
+          "title": "New Zealand Agritech Startup Halter Reaches $5.3 Billion Valuation as Smart Cattle Collars Attract Global Investors",
+          "summary": "",
+          "source": "Sri Lanka Guardian",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcGV6NGVFcHRZZl8tLW5SLS1pbHJPYkRZOXFfUm9FeVpCZnRIcUZySXBLR3BjRU9xT285MjlIc2trbmJ4dk1POVM2MHdTTlFuNWNhajN0emQ5MjV4bUdSV3BTRm42Q1Y3NUZlV1dnQTFBWU5YZHMwMGZ3dXBMbjItQUNBUTJkbjI4ZVdZUV9xY2xjRWFPeUN5bENTMHE3MGJkN2NFMDZvWDctcGVyMFlLMUZ3dnlRQVk2Tk55ZnlfS0MxX2gzbE8ySkoySzVMSXJocTJKOA?oc=5",
+          "published": "2026-12-16T06:55:33.000Z"
         }
       ]
     }
