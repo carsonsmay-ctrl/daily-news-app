@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T17:41:04.014Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T18:05:31.893Z",
   "timezone": "America/Chicago",
   "summarizer": "snippets",
   "sections": [
@@ -9,6 +9,21 @@
       "title": "Software deals",
       "items": [
         {
+          "title": "Bending Spoons: A Big Bet On Future Acquisitions",
+          "summary": "",
+          "source": "Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQTEzVXRvLXFwQU5kVWtiS1lMay1RV0ZJaGVNajBsYmtDVDBndGpjNUt3TnRLbnl1NUVYSF9nX1lGWTVRSXRxcmdYWVh4dUhMeHZyMzMwRDZDY0pjenNtR00tcmE1bmIzOHZHSE92d0ZOcDhMVzVsM2ZBSkhkcnRfUWEyOFhjRGtWWTgtVDVYNzFBdw?oc=5",
+          "published": "2026-12-27T03:55:35.000Z",
+          "watchlist": true
+        },
+        {
+          "title": "Intuit, Adobe and Salesforce stocks plunge amid SaaSpocalypse fears: Can the software giants rebound?",
+          "summary": "",
+          "source": "Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc3JzdEFqdlB4NEZUbEt4SjhGX25kZV9xMHk2bERlTVFURmFfR21sa3RNVTdiY09aU1pFXzRrVDFveTVDXzZCVF9RTno0X01KWUdMVy1sdGVFVGZHUFQ2aDl6eHdOblVETkZtWHE2cnNLcEV3R1NNM1M1aEYtYWozVkVKQnVDanN3LXZSM2QxeUpaZjZnQWxsdk5YRDUzMVFLdW4wUkdpeW0yUUlxYzBabWxwZ09wLWxTamlxelA0dVhqUFF1MUpkc201Vlc1VnFsWUtSTUhWc2pwTHJJU09GWQ?oc=5",
+          "published": "2026-12-26T15:01:00.000Z"
+        },
+        {
           "title": "First Principles Tech Acquires PAIRIN To Expand AI-Native Workforce Development Offerings",
           "summary": "",
           "source": "Pulse 2.0",
@@ -16,46 +31,32 @@
           "published": "2026-12-26T13:45:34.000Z"
         },
         {
-          "title": "Factorial acquires Kenjo and Agyn to deepen German AI push",
+          "title": "3D Printing News Briefs, December 26, 2026: Acquisition, Software, Ceramics, & More",
           "summary": "",
-          "source": "The Fintech Times",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVgydHhsWi1xQU1tTWFZdXl1NVRwNGtDLW9taXNZamtpYWxaM1VZOUEzU3kyVjB3Z2EyVlNOWFd3ZmJXdHFhM3B3M3BhcHA1UEpBMVRqeWdDQVdLS3A2eDFDU3BnU3hobEw2M0tNTEdJM1FtYnl2NEZLRl9ERnNWSUtQenZNMm4ybVFFbGJwbmlkbDA?oc=5",
-          "published": "2026-12-25T12:32:02.000Z"
+          "source": "3DPrint.com",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kamNRUjAxNFFONDRjcHBnY1ZYSW90VVZNTGJPN0QxWjh2Zm9oa1VBOFBJTUZKR2hNaWF4bjFQd24ycEpKaDd1REJuZU5XaXdDaWNnbGUtSTV1elY1MnFXSjdkYnRVejdXVGJEVGtLRdIBdEFVX3lxTE82ZTBwMGR2M1Vzb3VfLUl5cGhOSHU0UnV1TmduNElJaXJ6SnlaelZUX0VJSFJHczdKV2R6VmtldUxOUEM0V3R1Vm43R0RIOUdMUlhVZEdSMmZXdUV0LThsMkNxSmp3cGdtdEdjMVJaeDl5ZGhf?oc=5",
+          "published": "2026-12-26T13:33:25.000Z"
         },
         {
-          "title": "Nintendo to acquire 70% stake in Japanese software company PUX Corporation",
+          "title": "AI agents killed the software seat’s dominance. Now someone has to define “resolved”",
           "summary": "",
-          "source": "The Express Tribune",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdXlYR2R2WV8tbEhZTTFqSF9Pcmw1UWVYUU5nRE5FUm1pNnNuX0tYdjZhbk9NT1dxRDhPdGEweXNGSko0MGVXanZCQTZQQnBhcVluYmRGRmtXYzR1ZTJXZ05heWRMb3E4bXNRYkRFTnB3a09VcFVHMlRHS2NxNnNWNjNHR3ZNaTRhNDlVZF91N3JDanR1Zk4wTDY5cHVjV0czZURZUk14T2hkOHdub1dF0gG3AUFVX3lxTE9naU9FRl9Sc2xSWXdqSUlDbWw3RzJ1elNxMHRqejI1WkVVTVF4bmg5aDMtUDByb01FdUZxTEFxSlpLdXM3YWV3R3ZZZHN4Wk56X0U3VzAxR3FsMXY4SGxiaFVhMTIxSlFaUVdzVVJ6RjJlcl9rVzRvbTA2cnlsa0g4aWdyeGRUTUNYMThRb2lSU2F6VUg2OXcyREc0d21WMVUzM1JkSmZXRHFpbVp3THdkcFdjNnlfOA?oc=5",
-          "published": "2026-12-25T09:06:25.000Z"
+          "source": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkRZMEs5SmlsVzlZSGt6YTNZMjctRmxDajUzU0ZWdkw0OE9XbFhVT3pUT0RuRURuc3VUZnZUUzBaV05xTlZVaG54Tm9aNnZCT3B4YVg3R3JiOS1zV3ViNTllaERWeUZ6Q1NPWV9DWmYyZWZzQjRUdlkydUlaS3BCS0poWHo2WUQyTHlJdWl0RlFIZ1pkV2c?oc=5",
+          "published": "2026-12-27T11:30:00.000Z"
         },
         {
-          "title": "Transmit Security Acquires RainGuard AI to Combat Autonomous Threats",
+          "title": "Plaud Appoints Software And Operations Leaders",
           "summary": "",
-          "source": "varindia",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlV0cXpYUEhPU2NrOHhTSnllRUlmNmE0aDhnQnMyVDNzcm5ueDN6NXFsZERUUFBIMm9XYjRGVlVfdTRvTW5GV0tGOC1pWm5wUmQ0OVpkSnpWR0h5Rk1UN19fMnN0OEs4UFQzTE8yRmFibjA2SV9NQXpHbllNZmt6Y3h0eUFfREVBTW45T25JeTF6VW03Z2tYSW5yOTdhMk0?oc=5",
-          "published": "2026-12-25T07:44:45.000Z"
+          "source": "SMBtech",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDVGlzcnJ2SVpJa2pkbVJwTjdYdmpOM3h0TmhGNXpwTjc3X2lBXzk0OXBwOFUtYXVrWkl2bWdraExKanhnd0Z1bUJweE5WQVNmb3F2OVFuRkZ0SmNzWnpELUtFaTVIeVhfYllFRS1Wbm1VLU9LT1k3cU1aaw?oc=5",
+          "published": "2026-12-27T00:18:20.000Z"
         },
         {
-          "title": "Constellation Software stock unit buys Hypoport B.V. in Dutch deal",
+          "title": "Revenue Leaderboard: SaaS companies ranked by revenue, private and public",
           "summary": "",
-          "source": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTlI5b3BzRWI3a2lEY1BzWGpwMkVUY01xRWJVUUlrWE1lQnFDeWM1OXI4anhUVk8yWXhJTEtHSFB6ODE3dW9sSDFDZF9qV0k1d0oxdEZkcjhHYmhfMnI4eEhRYkxqNGl6elpfSW9HenhxVlZGa2hBSjBKWmpiNHZRN2dnVUdCcWRvdnJ3V0JXR3hLWmJCWTB5MHczdmhsX3JoVU1NMjNVWnY1aEZEY2N3Mzg1eWU3TXBQZUNDRG14RUUxTTYtMUJF?oc=5",
-          "published": "2026-12-25T21:13:18.000Z"
-        },
-        {
-          "title": "Codan buys US defence software firm VES in $28M deal",
-          "summary": "",
-          "source": "Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT0VaZ3d0TWRENFd6Rlh2TnBKbjVEaC1qNTl3bnlXM2ZzS3dYWkJENkkzTlV5U01oN1NRenRJaGo2TjV4WXN5Sm1hYm9kVU1wbTFHMm8xNmtlQUNIT01mV0o3OHhBWllnUG1BLVpKMjhPRVdZaDA4Zk9oU1FGYndpd3ZsUXE2dVJqeVdvVFBn?oc=5",
-          "published": "2026-12-25T05:41:41.000Z"
-        },
-        {
-          "title": "Godrej Ventures Leases 270,000 Sq Ft to PTC Software in Pune",
-          "summary": "",
-          "source": "Construction World",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFlpbVBDMTh2aEtCcGp5eS1Dam42Wkt1WlBRR1BmTWQwLVE1N0tFZ055UnozMWxYQllNTlhiT1FhRnhZdm9tQUdJazVNYzJmNnpxTFo4eFBlekM0XzRLWTRGZTNoWGV5R3JYQ3NKaFBaZ2h2Y2NvYko3N3RIMHB6b1BKWElfTVNpZWRJRFZtWnBGbExQWkZqX2tXMm9VaGVoRDJ3OER1QjdnMjdjTW1UTlhURFVQSUNVRllLQlV1cGVKaXE5Q2dCUkRXdDNOcGxaeDlyVzU4bUwyQQ?oc=5",
-          "published": "2026-12-26T15:17:52.000Z"
+          "source": "SaasRise",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1GU3B5LURkUWtUelgwTUR4UEx6YWp6X0Y1TzlwZk9ibGxNSHN1b2xzNEJIU3E1VWt2UXdNZmJrZVluUQ?oc=5",
+          "published": "2026-12-26T21:59:53.000Z"
         }
       ]
     },
@@ -64,6 +65,13 @@
       "title": "Distressed deals & M&A",
       "items": [
         {
+          "title": "RNDC bankruptcy: liquidation plan took effect December 2, and administrative claims are due January 4, 2027",
+          "summary": "",
+          "source": "ElevenFlo",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQjYxbjlESHBtZHpLWndtTG1SQ1ZfVkNCRUVCMG9PZ291ZndCTF9IeWpnWlA4VVZzVmYyMWN5cld2X3VYQnRCellTNVNwb0h4cUZyajZPVVdPUVJudW5PYUZPaEhlRmJtQUJpNFJWZE4zSmRHYkFUZWZvV1VNa0NOUUZpdnpEX2dDZkV5bXVR?oc=5",
+          "published": "2026-12-27T12:29:35.000Z"
+        },
+        {
           "title": "Costco and Nordstrom supplier files for Chapter 11 bankruptcy",
           "summary": "",
           "source": "TheStreet",
@@ -71,46 +79,39 @@
           "published": "2026-12-26T13:33:00.000Z"
         },
         {
-          "title": "2026’s biggest Chapter 11 bankruptcy cases and resolutions",
+          "title": "Mastercard acquires BVNK: deal of the year in the stablecoin sector",
           "summary": "",
-          "source": "TheStreet",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVWs0QV9ZdEFITFpidFlFRDF4SXVPLWpEa1A0Z0l4aFlJYWQ0Z1lRS0s0aFNhcjBKdzJnZ2o4Rk9xTkw0QmJaTDdES01OaFc3STdzTUtzemRER0NVeDlJT3pZcWhab0hsTHFpWlpzTzRjc0s2Q2J3bU41YlRaNVFZc1ZqR3JDSmxNMi1ucFV2WjVERzZ0?oc=5",
-          "published": "2026-12-25T15:33:00.000Z"
+          "source": "CoinSpot.io",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSkVhdjA3T29lLTBtV0ZMSDdONlE1a0JWajBWem5pZE93N0MzUEdrVEtjSVNKSVVlblZnOG5oQTFvWmMwQ2lEcWNlcXV5RVE0alpJRGx5UFA5alVDYVBaOGRzSHpPTnVadV9JODlLX3pueHFiV0JWUjhwcE80bFVlYTFJbml5Zml1Q2tJU00wcFo3N1RwT1I2QzA5SFZQZw?oc=5",
+          "published": "2026-12-27T12:01:05.000Z"
         },
         {
-          "title": "Future of iconic ‘bug on a pole’ in Salem in question amid auction, bankruptcy",
+          "title": "Saudi Arabia's stc acquires Umniah in $575 million deal",
           "summary": "",
-          "source": "TribLIVE.com",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxSzNQSGFCU2lPdXZnaWhhaWlPYi1HQ25wTC0tLXNzUTE2ejEtWTZKcWRGQjlqc0RLSDB0NHRUTWw5VzFXZFctZ0xFVXRQd1ZiZnlsaFlB?oc=5",
-          "published": "2026-12-26T10:45:03.000Z"
+          "source": "Ammon News",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YSU1lOE5wTGt3RHBPOU10dGp0aS1Fbmh5OHBpTzl1bU9IeDVWX0FHOElTNEV5dVZBRHlKbUVoSTdUSVBVbDd4enpDYkd3elk?oc=5",
+          "published": "2026-12-27T07:54:11.000Z"
         },
         {
-          "title": "North Carolina wine bar group Foxcroft files for bankruptcy after closing two locations",
+          "title": "VIDEO: Pinky Cole Moves Into $15K a Month Rental Amid Bankruptcy",
           "summary": "",
-          "source": "NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOGJSS2VpazlTZFFSdk95WnVia2tfSjFXby1RM3FFLVVzUUxjUWlBX2hoRVE5Y2VRakNsa2o4anpVRUZzcGw0QnV6cVlHMUtYRkpDX20yRDdLWThBU3cxbUV4MEl6c1puaTlndkVubDFMX29TMm5PbjY5N3p4OE5ucV9tTlg4bjdBNWZUMzN0dmVqWERIdkctcXlEZllibVo3ZkxEZlV1VFJVTG1IUW9obklPX1ItLWVfRmNDWWFPdEY1a2N2WjhPaEFUNDhZcm5MZ0prWXl0aElGOFlIS0ZwYlFNd3VEampHUGc?oc=5",
-          "published": "2026-12-26T15:51:15.000Z"
+          "source": "Reality Blurb",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOay0ydkUzWlVCck5MQ1drNXh3bzkyemttSUtOZEtTQ3hSNjRkV1VKOHc5ZHJVOERYLWxaOS12RlhUZVRqZjhnWHJUM24zZTBaMFUtekVodExNcXU1aC1WLVVxOVIta1VpX3pGRzV0c2pDQWdfRFBNZkJmd2ZFeUtZTEdocHpxOFVzWWxQNFJzajBMMi0teGdNNGxqdS1LREtuaWR5dEVfQ1UyZ2JYQUZvMGhmRGpGbkdRVVZVay1RZHhmallZc0k5ZmZTVVgweEkxSXVCaFYwVC0wV3RiMVlKTk5BZw?oc=5",
+          "published": "2026-12-27T16:13:23.000Z"
         },
         {
-          "title": "Picklr Franchise files Chapter 11 after parent company",
+          "title": "Florida sourdough pizza chain that grew from a tent to three restaurants has filed for Chapter 11 after i",
           "summary": "",
-          "source": "ThePickleBase",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYRWowY1gwS1pOMWJKQ1NCd083bEtWWVN2TjZQQmlsYlR4cWVYRFR0UldHZndqeDFmdW5qVjhYanJ4Y0tUU29CZGtkMjZaY2JWTjZMaXlNREpnaF9tUENPQnEyM3Y2OGU3UkVOSUMzaw?oc=5",
-          "published": "2026-12-26T09:08:53.000Z"
+          "source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxPS3lDelU0UmtqdTBBMC0xQTJtQVBmTDNpOGxzS28zUC1POHBJcG5CQlFIaHQyanZVd1VrcF9lRFpieFBJYXZ6WjJEeGRqa2tMRHR0RmR4UElNQWFOMlB1Szc4OVFBVHJoUDc5ck1FMFJGOUh6SmY2LWhyeUlUWWQ3Zi1vUFJ1WVhyQ0VnTGJFSlVjUXhZeWVISXI0NXhveUxxbkJ0b0pDUU1UZFVhZHEwbkhyM3psS1Q0ZU5raWwyRWlCYXlncThaaDRJWElhWmJ0ZmFBNGZEdURMR0RrakZ6THBmcHRlM2k3NmVNVFpMd0xmMFNmVUxiVTE2UGtuWHlDNUE2OG51R2NmNE5zU3lKcnVuM0E0NmlCNEduSlk3UUo3X1p4elhobjlFVGpXU09wVEhFYWhpZlJfa0s3Xy1VZVRHX3pnNVozaG5YVWR2WFRoM0VvS0l0U0lMdkE5Y3E2T001czgxODhlY2c0ZFp2Mmo2NlhibHhvVXIwb3k3eVlya2N6TTdPTkVHenZ5SUZTb1U2MEJtOFBaZEd1NmQ0SVQ2V3dicHMzQXhVeENMa0NCOFY3eHUxWUNsRFAwbm84RGRSai1QMURzNlZvSkFOMl9n0gHXA0FVX3lxTFByWE4wOTRYVEpVSDdtWUxsNjJKdV9jYUN4dnVlUHZUNGUzYXFNWEtuWkdZS0JDVjNhVDk3My1vNWM1ajZIbC1fcTFnOUtDT3JtaUI1aVZkbVFnQk5KZWdYREpRN2FreGRVQ1Vyb3FxVHNIMHo3b2M4THI4ZldOU19mVkZDdm5Hc3NLR04zd3ROTjFLdlpmd3U3cUlTQzBnLU5KT2o4R2NRcTJyNVBqUU1hN1Z5M2RUUlNsVGJPdW1IY0d0THZHY3hkcFN0TVd6VDQyR3BxZS05MFRldEpyOVVvUFdPUHk5dXB3cFN0bDd4WUlPM21jaVZ2SmRFTFR6dVUtSC1ITmY5SjlXeU8tem9FVTFHamFPdl9HVVpJQmpFMV9uUW91UFFCQnZLNU1hMWllaEtwZjVQbVByWl9YaUhrQ0ZwMzQzM0toaTNLYnprN01HSnlFNmlZcV9Wd3VjU0V6Q2N1bEFObGVpOTllNVZtSHltcW5XNjhueF9lVVNXUHpIVlFvN3pjQW1YZEg4bkRKcmVZa1FRU1VVY2ZDN240LVhmeWRhUWx5Vmt2dXNPenFiUUNrNlVqSnhmaXZfeFR3RVZYNEgwczhrX1FjcTFNOWpfMURyOA?oc=5",
+          "published": "2026-12-27T13:31:00.000Z"
         },
         {
-          "title": "Nagoya Textile Maker KB Tsuzuki Files for Bankruptcy in Japan with ¥3.9 Billion in Debt, Bowing to Price Competition from Imported Yarn",
+          "title": "Palo Alto Networks Acquires Israeli Startup Terra Security In Deal Worth Up To $550 Million",
           "summary": "",
-          "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQZWFUWVg0aW9hVlJJYUxOaVR1ZFNWdFdlcXZ3cFBKRXZ1dmtlakd0OXdndkVoX200R014SlFsNk4tMlpBQU5jNFVIdmtKd0FUY1dOME1ENWdpQWdIVDVvQjF6dmFKOW9iT19nRjlJT2pZTnB5dUE?oc=5",
-          "published": "2026-12-25T08:05:00.000Z"
-        },
-        {
-          "title": "Florida Pizza Chain Files for Bankruptcy. Owner Blames a Culprit That’s ‘Killing’ the Industry",
-          "summary": "",
-          "source": "Inc.com",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOakhrV09zTTRCOGFOcXBnT2NHTVpmNTVoY2M1VG5xdUxEZGlBYno4Q0huODlWdnBWcmhiMGozVnloMzM3TnFVTksyVEE2OXA5ZDJYaW9VQ0NNQ1ZQcHVSSlBaOEFKRV9pWHZoRW83Z18tc0luNEc0alZRTGdhMHFWWGlua1VpbUNVZHk2Wnd6T1FjWWRzSWpqQ2VqcEh4LXJUS3hjSUlPd1preXNZd0c1ZHlBU2VkSWk3aTVHZTNFWXNVcHNnUU1hTFllMDU?oc=5",
-          "published": "2026-12-26T00:22:33.000Z"
+          "source": "VINnews",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSTBvZ01aQW83X0gzMm94eDJCRDhPVUo1M2ZzUXMyQ2ljTjFINGpSaEMzNEJlMmhTbzBEY0Q5WEpPelphNVNMSHJMazJ6NGhQUDJSX0hyY2w1YTRydU9KZk1maXZ3bUMxamxYZTdZSGp2RXBaNmxrcm9uX1lUU1phZlpEZENyNjd1VFZ1Q0xRd1pMR3gxVUZtSTEweUMzM3Z4MWFNMGF0dkpJbmtwU1BVRzRSckZmUXI1V0UxX21Tcw?oc=5",
+          "published": "2026-12-26T19:30:42.000Z"
         }
       ]
     },
@@ -119,11 +120,11 @@
       "title": "Regenerative ag & grazing",
       "items": [
         {
-          "title": "Regenerative Grazing Gives Pennsylvania Lamb a Unique Flavor",
+          "title": "Can regenerative agriculture make your wardrobe more sustainable?",
           "summary": "",
-          "source": "Lancaster Farming",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQV1JSeU5TZ05JWWNnTEFmQWlQZzR1R3BCMDdXR2c2ZlpJcnUyem5jSzU2WVBzTHVRM3ZvbHJWdm1kai1Ta1ZEeXp4dFhPMU9fTElqc1V6c0JzUzFWM1B0b3AxdE9LeE4wU0hrZnlUUDFMVmN4TjM0c2tQbEZ6SXlUZ1JubkVlM0lONnVOQjFKSVhWZzlqVGxFLVJ1aDAzWllnRW9YdjgtZDBLeFdncUttYkpiYVN0ZlZWeDJJMnBNQ19iY0J6QktnNTdRX2RVNnRpU25FdVRBVjV0NTFrZzM3RzNqOTdVd21kdkNHX0lzLWUzbkhRbWJDQTFn?oc=5",
-          "published": "2026-12-24T17:00:00.000Z"
+          "source": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdEluRDYxYS1Db0YxdXRBQ09YdEJnZ2xfb2VtZVpVT0VYeE4xb2JJdmRIYXRfb3FZTG9kVkdFdG92Z054amhLdjdpcFc1RHNwR0lwQzh3b3BjMnQ1cVpqdVM2blg4UEVfSHZ3cTg2Z0VqTXBFR3dOM24xX3l2dU1YdjFIUEtJbU81X1FEb3QxSWpxSDFWcUdOSjhiZE1iY0VYb0Fid3B4aGdpTzhJajhGcFh2NWcyUXc3b3o5akRzUEFOa2pIc0NKQkluTnFpbnNZbVE2aGxlYjZIME3SAeIBQVVfeXFMTjkzck9sakcyX0JOeEZ3dVp0TEV6SGQ1b1JOOGJ4Ri1fY1hnWE5CVG5mV09xZjNFVi1JTjhfOXNjNm43eXVEbEl6aXNiN0prQ0FObVJid1c0RUcyaG1rZUZKOW1OSFc1Y2VZRi0zNTJNNld0Tk9jT1dfdk91WDlwbGU2NU9uZ3RHeWRqVWhwcUN0cWxEVmFiOTlyUHdCWGU5ZGc4QXRUUzhyWHpKbVRiX1pWbGlvbjlyS2xUVGlYS1hnWXRReG94LUthRHpDUkxGeXk4XzNzYzg0YWxDeEYwV0I4UQ?oc=5",
+          "published": "2026-12-27T04:00:00.000Z"
         },
         {
           "title": "NOW LAW: Heinrich Secures Wins for New Mexico Families, Farmers, & Ranchers in 2026 Farm Bill",
@@ -140,13 +141,6 @@
           "published": "2026-12-25T16:48:36.000Z"
         },
         {
-          "title": "Soybean-Wheat Rotation Boosts Soil Health by Up to 37% in Long-term Field Study",
-          "summary": "",
-          "source": "Food Manufacturing",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUWhxTHRwenVkclVadjdvQWxONnB0aXE1RGFtQWhFY0hNMlR1dURURW11MTBkdTFQYjY1azVNRDhLOGxvTXBjY3dDQ3BSYWVJc1BMVFEwbmk2MmVLdi1RVzZOc1J0TWVadUJKRTYtdG1QLUg4eTF5RFdpSXhaT1BZNlJLZG9EcjhpMzhVdEZXbnNlX3BwN1lhZS10eE1DX3hQZWZielBPR3NsWGwtV24yNWtwRUY3OU9xU2pHbXdONDB2LU9rdl92aUJGSm11NWk1cmk4?oc=5",
-          "published": "2026-12-23T21:42:28.000Z"
-        },
-        {
           "title": "India makes first soil carbon payments to farmers in Punjab, Haryana",
           "summary": "",
           "source": "DD News",
@@ -160,53 +154,32 @@
       "title": "Cattle & ag markets",
       "items": [
         {
-          "title": "How are cattle feeders growing cattle to record weights?",
-          "summary": "How big are they?",
-          "source": "beefmagazine",
-          "url": "https://www.beefmagazine.com/farm-business-management/how-are-cattle-feeders-growing-cattle-to-record-weights-",
-          "published": "2026-12-25T15:25:09.000Z"
-        },
-        {
-          "title": "This Week in Agribusiness, December 26, 2026",
-          "summary": "USDA leaders look back on 2026, from screwworm and trade to school meals and fuel aid, and outline Secretary Rollins' priorities for 2027.",
-          "source": "feedstuffs",
-          "url": "https://www.feedstuffs.com/market-news/this-week-in-agribusiness-december-26-2026",
-          "published": "2026-12-26T13:00:00.000Z"
-        },
-        {
-          "title": "Cattle Rally Into Christmas as Soybeans Fade on China Uncertainty",
-          "summary": "",
-          "source": "Dakota News Network",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTFU3SjhvZEc4SUNsUUZ5WTlwVldoMzBPbFFsRWM0bDZRMUQxbWIyNmhLNTBqanhzSDBRQ1FYSEJjTWxBa3NldHVWSGhQM0s4dzVYT1ZGVko1cUs2MDh6RmpMcFphN3V5dEd4QXVTTE1IQXpFaGhvcko5bHVfUmx2SGZoZHRzdG9XQUJZY041UmhfZkZjd1R6TlYwRW5uOUIyMzJMdHZtTENaSkdQeDh3Rw?oc=5",
-          "published": "2026-12-25T09:04:32.000Z"
-        },
-        {
-          "title": "Alberta Ranchers Preserve Land, Cattle and Family Legacy",
-          "summary": "",
-          "source": "DTN Progressive Farmer",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMmRFdE96eDJtT1JjQXpZRi02RTlQdGxNLWhzSVR1ZWJaR0V3QkQ1ZTU1OU9XNUZGUFgzWHZXejNxSkxkc1p0LVdzNkhNNkduZUp4NTFRdEhBMjNJX2ZYSGN3NG1oMUpqRHBJd3A1RVc5SUJmSUR6SENWT3AwVGtFcXhHNzVsbGlNbDZxYjZMQXZWZlV5UXRwMnp4Szk5MFlzNDJvVlJoUDQ?oc=5",
-          "published": "2026-12-25T10:50:00.000Z"
-        },
-        {
-          "title": "Cattle Bulls on a Buying Spree Ahead of Christmas Eve Close",
+          "title": "Cattle Bulls Go on Buying Spree on Christmas Eve",
           "summary": "",
           "source": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM24tRjVFbkFPT1JqV3Qwcy1vZmUwSUlDWFR1ZkVvWG80Ry1CWlJuVHJFeHh6Z1EyVmU4SS1WVkI3XzFWWUVHQjZaOTJyR0w5eWlVV2Y1dFptaS10eW55aGZJb2Q2andyc05iempoTWhWMWFCS1VOTXdQUk5iU3ZVYUkycTZiWXJ2Mmw4?oc=5",
-          "published": "2026-12-26T06:35:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iemp2cDZhbjZ5aGtfQ3NsdUdKVjMwY3hPdHVIZGdOOUdXZXJ4N2x5NWJSOGowck9QalZqaHp1NURzVnBBMmpRRVBIUlpuaU5fRU1xU3hIOTBKZm1sT2diMTAwUlMwR1FYQUJPNXRYdWFQbHp2QlI0SDN0SC1WRFE?oc=5",
+          "published": "2026-12-27T01:28:00.000Z"
         },
         {
-          "title": "USDA Reviews Foreign-Owned Meat Packers",
+          "title": "USDA lowers corn export projection",
           "summary": "",
-          "source": "Lincoln County Journal",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWW85U2ZmLXJxMmlXcnBDREVZaDJPOVRFczRPUXg2VVl4NnVmTXBvVnJ4dDVVMkpBWEdxMk5XUnphS3Z4NC1XcFFsQVQxMTlsRWxpa1R4OG5NTDFhblNGd1RYeUtVR3kzczBjOUJQSndBdWZ0d256RHo2Zkg1SDctUnM5Z2I1VTNWZXZCX3N5R040Tlp5amdOSTdOcF9SSXk4?oc=5",
-          "published": "2026-12-26T06:00:00.000Z"
+          "source": "Agri News",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQjdLRWVOZDRkUGV5WU04VHVIVFlkWjJ3QnpFaEhWeWtzTk9SSVhnVDlXZklPWTBOTWl2NldFVm5SaVJNSkpUWFVkX2pwUWtHRHNxdklGb19ZQnpGczVSaDBUU2g0X3B5RlhYMk84cmp6Sm1YUk1pTzVmeHoyMWN5dGFfTmRIbWRUSlgyTzR3?oc=5",
+          "published": "2026-12-26T20:30:00.000Z"
         },
         {
-          "title": "Wisconsin cattle placements hit fifth month of record lows",
+          "title": "Wheat Facing Pre-Christmas Pressure",
           "summary": "",
-          "source": "WKOW",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa1d5NlNHMU5zbnhYekdfMDltcGFhLUQwcmFMMGpvUGZMa0Njenk4TVhlV0ZwbzhKNlh4YTg2cVc3NTd1Y3U0X1FINl9nQkR1bklRamxKT3R5WmhMRnQ1Zll2dEhLRVdYMkVHQW42X2hjcy1TakVXaTNONkhJb2Fncmk0V01vTU92TlMydjZEdEs1UklsOF9fdTQybTFZWEtybWJpSlJhQWtmSWRLc09iV294VGFySVplcy05Z1RHaGlzd0tzNTNRU3Zodm5fTXZIY3RfcGFhVQ?oc=5",
-          "published": "2026-12-25T18:30:00.000Z"
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XMUtseFdtSW5Eekl4bndCSWJyTkhfTTNtbGxOcXZNLWhQallFZE5wNEZzVU9wSlF0bnQzNm5OYVcyOGZRbHF1X2Q5X0N6dm9McnkzbEpEdy1ISk5zWU1IRzRCclE4c0Zxdy1TSEZDS21naUY5aWc?oc=5",
+          "published": "2026-12-26T21:50:00.000Z"
+        },
+        {
+          "title": "Soybeans on track for third weekly gain",
+          "summary": "",
+          "source": "Business Recorder",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX3pBbWQtZmJYNVRaUFpmejhNOU5PQUFhVmpmWURUYVhPNWtJV2RDOUhuVUtzNHZva1N2b1ZHQXotWUFUMHE3ZklqUzF1SFJTVldjcE5ZN0VZeGFCMGtwWjBnWF82QVNFSXZFc3RkNE4tTG9iWHBENmhhc3dUTkZxRTJxLVRtZ9IBVkFVX3lxTE9DTVNyTVVZVm5DampmU3hYOHhubjl2YWtvVTBQY21FWjI5a1hLNnVPMTlHSWRWUWlFSnlnV2tlVmFqejBFbF9HVDBtV01mZDZmSTV5dHdR?oc=5",
+          "published": "2026-12-26T21:08:36.000Z"
         }
       ]
     },
@@ -227,13 +200,6 @@
           "source": "The Robot Report",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM0Ixal9Melc0dk9KYmlrbnVISGo2MVY4dHk0a29BWVRraWVWRVFaakxfMDNvVFhvX2ZmckgtX0lCR0dJckhMMVp3ZGxRQzV3MmNKWURDSFZZOXZpaFBsZGZPUnEzYVZMWVdFYU1JN09iSDNxMG5iUE9ra3dzdTA3Qk9aX2xYUVBadTd3Rnd0MUJ0UThJVVlVclVjTFY?oc=5",
           "published": "2026-12-25T01:17:24.000Z"
-        },
-        {
-          "title": "A Bengaluru student saw his uncle struggling with manual farm work and began designing an electric tool i",
-          "summary": "",
-          "source": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxNUDZobWUwQmROZjFIZ0pzQzUwbVpCLWVyOXVXeHRDdjNfd0VlVHpWdnZtVzN3UWg3SlE0cng5MzdPODdzSXkyNnZSWkJtZ2RidWs1OU1wM2NVOEtaRWpjU1ZObDg5THJwMUFnb1RZX2JFbVFCNnJWX2RKYXZqVkt0cGxWN1RQbnM1Y21HR2hPTF9mYVFtc2t6ZldYS18zUVgyR3Q1T1JORVc4aE80ZlNhNlpfSVNIUkNIYmptZ3ZxeVBJQThNbWJsaU1oZTkxSXhlLV9MZ3BRUUo0SjBJZk93U3ZSamRSbFVoZWtiNE1jOXhEcmJoWWkwTWJpNFNqVlVmaFY4aGJPcW9ldVJHYklEc3ctQVYtM0FwSHliRmlSVlZlcW9OdkNuemtRdVNFQk90cjcxZnY1NTNuNVQ5QXV4SWJwaDZqV21EWERlcW1ZRWx3N0J0cjZJRnNPNzV3ZlRvMi16Y0dnT0dPY1pYZHpwa2F4ZHFrYllBZmhaTEJkTmlYRXNuZGlrdklwbGo0eW1TZV9OdHVLdUJOb0JRc1pmRtIBpgNBVV95cUxPTXJOMXFPLVJJM054VjJwdTd3RGYtV0d3YUVvcFBVWk5qUG5BNHk4cWczQ1g2SXlhd1lIVnhsMVRrdTE4dDJDb2ZiOEg2WVRlQ3dEZzNPdFRkeEhacFU3VTd6VmVDRnNzYlp0UGhhMHZIQWV0MXBaaWUtMGpPbHk1T1JxenpLWkZ2SDlPbXIySG1OcVFVS3NlZ050YUk5MWREZl9fTkFpNWYzbE9NYkdvZ2p0RE9Qbkt2dkN0cjFGX29xdkNPak5BWGFRdklkaDhCS3RLU2ZFNXJJMGY1S2s0ZlVkVXB0d3RuVUw2cEVTOFI4Mk5lNWxsUkwyT1hqQ3VIN3VPd1RoWUlDeU1WYnVuOHFQczh4c0g3OUpyQm5CMGpic2pKdXNoU0tUSjJ5NVI2VVU5dFpkZEM2cktlMU9XTVA4bl9jekNOTzB4dV9Qemd6dE1FbEExUFZSVjJSWWNsTFByZEMtQkpoRC1tRnplT25YZGhLTmFPVmlUdGtVTVFvb1J1MkctdUUtclluYWJPay01R3JWSzVOSTBBT1JCeU5iX0R5dw?oc=5",
-          "published": "2026-12-24T03:39:00.000Z"
         }
       ]
     }
